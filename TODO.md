@@ -18,4 +18,3 @@
 - [ ] Anthropic, Gemini and Transformers adapters (Phase 4)
 - [ ] Economic simulation (Phase 5)
 - [ ] Test the review form with a screen reader; translate its interface into Dari with a reviewer
-- [ ] Linux has only been configured in CI, not run
