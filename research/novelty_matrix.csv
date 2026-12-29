@@ -1,0 +1,14 @@
+work,bib_key,afghan_dari,iranian_persian,romanized_dari,english_paired_same_task,practical_document_grounded_tasks,native_human_validation,cost_per_success,intervention_comparison,open_data,evidence_note
+AfghanEval v0.1/v1.0 plan (AAII),afghaneval-aaii-2026,yes,no,not found,not found,partial,yes,no,no,dev split,Closest overlap; v1.0 adds authenticity and culture; own-passage reading comprehension planned
+One Language Three of Its Voices,arnob-mahi-2026-one,translation only,yes,no,no,no,not stated,no,no,not checked,Dari appears only in FLORES-200 translation data (Table 1)
+Sawda,sawda-bench-2026,yes,partial,no,no,no,yes (1 validator),run cost only,yes (prompting),no licence,Translation intent; LLM judges under 50% agreement
+APARSIN,jafari-etal-2026-aparsin,partial,yes,no,no,no,yes,no,no,not checked,Sentiment and translation over 14 varieties
+FLORES+,flores-plus,yes,yes,no,yes (translation),no,yes,no,no,gated CC BY-SA 4.0,Parallel sentences
+Belebele,bandarkar-etal-2024-belebele,no,yes,no,yes,partial,yes,no,no,CC BY-SA 4.0,Parallel reading comprehension without Dari
+Global-MMLU,singh-etal-2025-global,no,yes (fa),no,yes,no,partial,no,no,Apache-2.0,Exam knowledge
+MuBench,han-etal-2026-mubench,not found,yes,no,yes,no,partial,no,no,not checked,61 languages
+Script Gap,khullar-etal-2026-script,no,no,no,no,yes (health triage),not checked,no,yes (routing),not checked,Romanized vs native script in Indian languages and Nepali
+Ariana Nexus service,ariana-nexus-llm-eval,claimed,not stated,claimed,not stated,not stated,claimed,no,no,no (commercial),Vendor statements only
+Cost-of-Pass,erol2026costofpasseconomicframeworkevaluating,no,no,no,no,no,not applicable,yes (defines it),yes (techniques),code public,Source of the cost-per-correct-answer concept
+Ahia et al.,ahia-etal-2023-languages,not checked,not checked,no,yes,no,not applicable,price and utility,no,not checked,API pricing fairness over 22 languages
+DariAccess (proposed),,yes,yes,yes,yes,yes,PENDING - no reviewers,yes (applied),yes,yes (planned CC BY 4.0),Pilot items are model-drafted and unverified

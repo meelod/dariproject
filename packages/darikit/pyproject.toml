@@ -1,0 +1,27 @@
+[project]
+name = "darikit"
+version = "0.1.0"
+description = "Afghan Dari text processing: offset-preserving normalization, tokenization and a provenance-tracked lexicon."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "LicenseRef-MIT-NON-AI"
+license-files = ["LICENSE"]
+authors = [{ name = "Meelod Waheed" }]
+keywords = ["dari", "persian", "nlp", "afghanistan", "prs"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = ["pydantic>=2.7", "typer>=0.12"]
+
+[project.scripts]
+darikit = "darikit.cli:app"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/darikit"]

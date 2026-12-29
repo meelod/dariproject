@@ -1,0 +1,11 @@
+# Pipeline check with a fake model. Its output says nothing about any language.
+name: mock
+dataset: ../../datasets/benchmark/pilot_v0.1.0.jsonl
+output_dir: ../results
+model:
+  provider: mock
+  model: mock
+  options: { accuracy: 0.7 }
+interventions: [baseline, explicit_language, lexicon_assisted]
+sampling: { temperature: 0.0, seed: 20261229, max_tokens: 512 }
+limits: { max_requests: 240, max_cost_usd: 0 }

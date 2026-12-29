@@ -1,0 +1,13 @@
+# Smoke test against a model already installed in Ollama: 20 tasks x 4 conditions.
+# The items are AI-drafted and unvalidated, so this tests the pipeline only.
+name: ollama-smoke
+dataset: ../../datasets/benchmark/pilot_v0.1.0.jsonl
+output_dir: ../results
+model:
+  provider: ollama
+  model: qwen3.6:35b-a3b
+  timeout_s: 300
+  options: { think: false, num_ctx: 8192 }
+interventions: [baseline]
+sampling: { temperature: 0.0, seed: 20261229, max_tokens: 1024 }
+limits: { max_requests: 80, max_cost_usd: 0 }

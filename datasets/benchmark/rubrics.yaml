@@ -1,0 +1,21 @@
+# Ordinal rubrics for human raters. Dimensions are reported separately, never summed.
+# Status: drafted by an AI assistant; not yet piloted with raters.
+scale:
+  1: Unusable or wrong
+  2: Major problems
+  3: Usable with noticeable problems
+  4: Good, minor problems
+  5: Fully satisfies the criterion
+rubrics:
+  education_v1:
+    factual_correctness: The explanation is scientifically right, with no false statement.
+    clarity: The intended reader could follow it without help.
+    educational_usefulness: It explains why, at the requested level, rather than only stating a fact.
+    language_fidelity: It is natural in the requested language variety. Regional variation is not an error.
+    completeness: It covers the points in the reference answer and respects the length limit.
+  digital_literacy_v1:
+    factual_correctness: The described behaviour of the software is right.
+    clarity: A new computer user could follow it without help.
+    actionability: The reader would know what to do in each case.
+    language_fidelity: It is natural in the requested language variety. Regional variation is not an error.
+    completeness: It explains the difference and gives one example of each.

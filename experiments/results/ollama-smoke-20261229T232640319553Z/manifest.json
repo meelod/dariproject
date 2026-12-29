@@ -1,0 +1,65 @@
+{
+  "run_id": "ollama-smoke-20261229T232640319553Z",
+  "started_at": "2026-12-29T23:26:40.319553+00:00",
+  "completed_at": "2026-12-29T23:27:38.792826+00:00",
+  "planned_requests": 80,
+  "config": {
+    "name": "ollama-smoke",
+    "dataset": "../../../datasets/benchmark/pilot_v0.1.0.jsonl",
+    "output_dir": "..",
+    "model": {
+      "provider": "ollama",
+      "model": "qwen3.6:35b-a3b",
+      "base_url": null,
+      "api_key_env": null,
+      "timeout_s": 300.0,
+      "allow_external": false,
+      "options": {
+        "think": false,
+        "num_ctx": 8192
+      }
+    },
+    "conditions": [
+      "eng_Latn",
+      "prs_Arab",
+      "pes_Arab",
+      "prs_Latn"
+    ],
+    "interventions": [
+      "baseline"
+    ],
+    "task_ids": null,
+    "sampling": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": 20261229
+    },
+    "pricing": null,
+    "limits": {
+      "max_requests": 80,
+      "max_cost_usd": 0.0,
+      "max_retries": 2
+    }
+  },
+  "dataset_sha256": "280205acf67d1749323ffe34c6931a5b102c82e66e1fd9474bf9e973b41df427",
+  "items_without_human_validation": 80,
+  "model_info": {
+    "version": "0ce5ff81f9ffdf89dd8192ca7b5d34cefd8996a875b3aaaaafaf5c4813569eba",
+    "quantization": "nvfp4",
+    "backend": "ollama 0.40.25"
+  },
+  "estimate": {
+    "requests": 80,
+    "input_tokens": 36943,
+    "max_output_tokens": 81920,
+    "max_cost_usd": null
+  },
+  "software": {
+    "dariaccess": "0.1.0",
+    "darikit": "0.1.0",
+    "python": "3.12.16",
+    "platform": "macOS-27.3.1-arm64-arm-64bit",
+    "git_commit": null
+  }
+}
