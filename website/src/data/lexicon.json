@@ -1,0 +1,1873 @@
+{
+ "entries": [
+  {
+   "id": "prs_000001",
+   "lemma": "پوهنتون",
+   "variants": [],
+   "english": [
+    "university"
+   ],
+   "iranian": [
+    "دانشگاه"
+   ],
+   "romanized": [
+    "pohantoon",
+    "pohanton"
+   ],
+   "domain": "education",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000002",
+   "lemma": "پوهنځی",
+   "variants": [
+    "پوهنحی"
+   ],
+   "english": [
+    "faculty",
+    "university department"
+   ],
+   "iranian": [
+    "دانشکده"
+   ],
+   "romanized": [
+    "pohanzai",
+    "pohanzay"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000003",
+   "lemma": "پوهاند",
+   "variants": [],
+   "english": [
+    "full professor (academic rank)"
+   ],
+   "iranian": [
+    "استاد تمام"
+   ],
+   "romanized": [
+    "pohand"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000004",
+   "lemma": "مکتب",
+   "variants": [],
+   "english": [
+    "school"
+   ],
+   "iranian": [
+    "مدرسه"
+   ],
+   "romanized": [
+    "maktab"
+   ],
+   "domain": "education",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000005",
+   "lemma": "صنف",
+   "variants": [],
+   "english": [
+    "class",
+    "grade"
+   ],
+   "iranian": [
+    "کلاس"
+   ],
+   "romanized": [
+    "senf",
+    "sinf"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000006",
+   "lemma": "شاگرد",
+   "variants": [],
+   "english": [
+    "pupil",
+    "student"
+   ],
+   "iranian": [
+    "دانش‌آموز"
+   ],
+   "romanized": [
+    "shagerd",
+    "shagird"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000007",
+   "lemma": "محصل",
+   "variants": [],
+   "english": [
+    "university student"
+   ],
+   "iranian": [
+    "دانشجو"
+   ],
+   "romanized": [
+    "mohasel"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000008",
+   "lemma": "لیلیه",
+   "variants": [],
+   "english": [
+    "dormitory"
+   ],
+   "iranian": [
+    "خوابگاه"
+   ],
+   "romanized": [
+    "laylia",
+    "lailia"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000009",
+   "lemma": "کتابچه",
+   "variants": [],
+   "english": [
+    "notebook"
+   ],
+   "iranian": [
+    "دفتر"
+   ],
+   "romanized": [
+    "ketabcha",
+    "kitabcha"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000010",
+   "lemma": "پنسل",
+   "variants": [],
+   "english": [
+    "pencil"
+   ],
+   "iranian": [
+    "مداد"
+   ],
+   "romanized": [
+    "pensel",
+    "pinsil"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000011",
+   "lemma": "تباشیر",
+   "variants": [],
+   "english": [
+    "chalk"
+   ],
+   "iranian": [
+    "گچ"
+   ],
+   "romanized": [
+    "tabashir"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000012",
+   "lemma": "کانکور",
+   "variants": [],
+   "english": [
+    "university entrance examination"
+   ],
+   "iranian": [
+    "کنکور"
+   ],
+   "romanized": [
+    "kankor"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000013",
+   "lemma": "بورس",
+   "variants": [
+    "بورسیه"
+   ],
+   "english": [
+    "scholarship"
+   ],
+   "iranian": [
+    "بورسیه",
+    "بورس تحصیلی"
+   ],
+   "romanized": [
+    "burs",
+    "bors"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000014",
+   "lemma": "رخصتی",
+   "variants": [],
+   "english": [
+    "holiday",
+    "leave"
+   ],
+   "iranian": [
+    "تعطیلی",
+    "مرخصی"
+   ],
+   "romanized": [
+    "rokhsati",
+    "rukhsati"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000015",
+   "lemma": "سمستر",
+   "variants": [
+    "سیمستر"
+   ],
+   "english": [
+    "semester"
+   ],
+   "iranian": [
+    "ترم",
+    "نیم‌سال"
+   ],
+   "romanized": [
+    "semester"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000016",
+   "lemma": "ماستری",
+   "variants": [],
+   "english": [
+    "master's degree"
+   ],
+   "iranian": [
+    "کارشناسی ارشد",
+    "فوق‌لیسانس"
+   ],
+   "romanized": [
+    "mastari",
+    "masteri"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000017",
+   "lemma": "فیس",
+   "variants": [],
+   "english": [
+    "fee"
+   ],
+   "iranian": [
+    "شهریه"
+   ],
+   "romanized": [
+    "fees"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000018",
+   "lemma": "احصائیه",
+   "variants": [
+    "احصاییه"
+   ],
+   "english": [
+    "statistics"
+   ],
+   "iranian": [
+    "آمار"
+   ],
+   "romanized": [
+    "ehsaya",
+    "ehsaiya"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000019",
+   "lemma": "فیصد",
+   "variants": [],
+   "english": [
+    "percent"
+   ],
+   "iranian": [
+    "درصد"
+   ],
+   "romanized": [
+    "faisad",
+    "feesad"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000020",
+   "lemma": "ساینس",
+   "variants": [],
+   "english": [
+    "science"
+   ],
+   "iranian": [
+    "علوم"
+   ],
+   "romanized": [
+    "sayens"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000021",
+   "lemma": "کیمیا",
+   "variants": [],
+   "english": [
+    "chemistry"
+   ],
+   "iranian": [
+    "شیمی"
+   ],
+   "romanized": [
+    "kimia",
+    "kimya"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000022",
+   "lemma": "فزیک",
+   "variants": [],
+   "english": [
+    "physics"
+   ],
+   "iranian": [
+    "فیزیک"
+   ],
+   "romanized": [
+    "fezik",
+    "fizik"
+   ],
+   "domain": "education",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000023",
+   "lemma": "وزارت معارف",
+   "variants": [],
+   "english": [
+    "ministry of education"
+   ],
+   "iranian": [
+    "وزارت آموزش و پرورش",
+    "آموزش و پرورش"
+   ],
+   "romanized": [
+    "wezarat-e maaref"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000024",
+   "lemma": "وزارت تحصیلات عالی",
+   "variants": [],
+   "english": [
+    "ministry of higher education"
+   ],
+   "iranian": [
+    "وزارت علوم"
+   ],
+   "romanized": [
+    "wezarat-e tahsilat-e aali"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000025",
+   "lemma": "تذکره",
+   "variants": [],
+   "english": [
+    "national identity document"
+   ],
+   "iranian": [
+    "شناسنامه",
+    "کارت ملی"
+   ],
+   "romanized": [
+    "tazkera",
+    "tazkira"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000026",
+   "lemma": "ولسوالی",
+   "variants": [],
+   "english": [
+    "district"
+   ],
+   "iranian": [
+    "شهرستان"
+   ],
+   "romanized": [
+    "wolaswali",
+    "woluswali"
+   ],
+   "domain": "government",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000027",
+   "lemma": "ولسوال",
+   "variants": [],
+   "english": [
+    "district governor"
+   ],
+   "iranian": [
+    "فرماندار"
+   ],
+   "romanized": [
+    "wolaswal",
+    "woluswal"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000028",
+   "lemma": "ولایت",
+   "variants": [],
+   "english": [
+    "province"
+   ],
+   "iranian": [
+    "استان"
+   ],
+   "romanized": [
+    "welayat",
+    "wilayat"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000029",
+   "lemma": "والی",
+   "variants": [],
+   "english": [
+    "provincial governor"
+   ],
+   "iranian": [
+    "استاندار"
+   ],
+   "romanized": [
+    "wali"
+   ],
+   "domain": "government",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000030",
+   "lemma": "شاروالی",
+   "variants": [],
+   "english": [
+    "municipality"
+   ],
+   "iranian": [
+    "شهرداری"
+   ],
+   "romanized": [
+    "sharwali"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000031",
+   "lemma": "شاروال",
+   "variants": [],
+   "english": [
+    "mayor"
+   ],
+   "iranian": [
+    "شهردار"
+   ],
+   "romanized": [
+    "sharwal"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000032",
+   "lemma": "سارنوالی",
+   "variants": [
+    "څارنوالی"
+   ],
+   "english": [
+    "prosecutor's office"
+   ],
+   "iranian": [
+    "دادستانی"
+   ],
+   "romanized": [
+    "saranwali",
+    "sarenwali"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000033",
+   "lemma": "ستره محکمه",
+   "variants": [],
+   "english": [
+    "supreme court"
+   ],
+   "iranian": [
+    "دیوان عالی کشور"
+   ],
+   "romanized": [
+    "stera mahkama"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000034",
+   "lemma": "نفوس",
+   "variants": [],
+   "english": [
+    "population"
+   ],
+   "iranian": [
+    "جمعیت"
+   ],
+   "romanized": [
+    "nofus",
+    "nufus"
+   ],
+   "domain": "government",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000035",
+   "lemma": "عسکر",
+   "variants": [],
+   "english": [
+    "soldier"
+   ],
+   "iranian": [
+    "سرباز"
+   ],
+   "romanized": [
+    "askar"
+   ],
+   "domain": "government",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000036",
+   "lemma": "ویزه",
+   "variants": [],
+   "english": [
+    "visa"
+   ],
+   "iranian": [
+    "ویزا",
+    "روادید"
+   ],
+   "romanized": [
+    "wiza"
+   ],
+   "domain": "government",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000037",
+   "lemma": "پاسپورت",
+   "variants": [],
+   "english": [
+    "passport"
+   ],
+   "iranian": [
+    "گذرنامه"
+   ],
+   "romanized": [
+    "pasport"
+   ],
+   "domain": "government",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000038",
+   "lemma": "دوسیه",
+   "variants": [],
+   "english": [
+    "file",
+    "case file"
+   ],
+   "iranian": [
+    "پرونده"
+   ],
+   "romanized": [
+    "dosia",
+    "dosya"
+   ],
+   "domain": "work",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000039",
+   "lemma": "فورمه",
+   "variants": [
+    "فورم"
+   ],
+   "english": [
+    "form (document)"
+   ],
+   "iranian": [
+    "فرم"
+   ],
+   "romanized": [
+    "forma"
+   ],
+   "domain": "work",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000040",
+   "lemma": "معاش",
+   "variants": [],
+   "english": [
+    "salary"
+   ],
+   "iranian": [
+    "حقوق"
+   ],
+   "romanized": [
+    "maash"
+   ],
+   "domain": "work",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000041",
+   "lemma": "سکرتر",
+   "variants": [],
+   "english": [
+    "secretary"
+   ],
+   "iranian": [
+    "منشی"
+   ],
+   "romanized": [
+    "sekreter"
+   ],
+   "domain": "work",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000042",
+   "lemma": "دهقان",
+   "variants": [],
+   "english": [
+    "farmer"
+   ],
+   "iranian": [
+    "کشاورز"
+   ],
+   "romanized": [
+    "dehqan"
+   ],
+   "domain": "work",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000043",
+   "lemma": "معلومات",
+   "variants": [],
+   "english": [
+    "information"
+   ],
+   "iranian": [
+    "اطلاعات"
+   ],
+   "romanized": [
+    "malumat",
+    "maloomat"
+   ],
+   "domain": "general",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000044",
+   "lemma": "شفاخانه",
+   "variants": [],
+   "english": [
+    "hospital"
+   ],
+   "iranian": [
+    "بیمارستان"
+   ],
+   "romanized": [
+    "shafakhana"
+   ],
+   "domain": "health",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000045",
+   "lemma": "داکتر",
+   "variants": [],
+   "english": [
+    "doctor"
+   ],
+   "iranian": [
+    "دکتر",
+    "پزشک"
+   ],
+   "romanized": [
+    "daktar"
+   ],
+   "domain": "health",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000046",
+   "lemma": "نرس",
+   "variants": [],
+   "english": [
+    "nurse"
+   ],
+   "iranian": [
+    "پرستار"
+   ],
+   "romanized": [
+    "nars"
+   ],
+   "domain": "health",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000047",
+   "lemma": "دوا",
+   "variants": [],
+   "english": [
+    "medicine"
+   ],
+   "iranian": [
+    "دارو"
+   ],
+   "romanized": [
+    "dawa"
+   ],
+   "domain": "health",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000048",
+   "lemma": "دواخانه",
+   "variants": [],
+   "english": [
+    "pharmacy"
+   ],
+   "iranian": [
+    "داروخانه"
+   ],
+   "romanized": [
+    "dawakhana"
+   ],
+   "domain": "health",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000049",
+   "lemma": "تداوی",
+   "variants": [],
+   "english": [
+    "medical treatment"
+   ],
+   "iranian": [
+    "درمان"
+   ],
+   "romanized": [
+    "tadawi"
+   ],
+   "domain": "health",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000050",
+   "lemma": "واکسین",
+   "variants": [],
+   "english": [
+    "vaccine"
+   ],
+   "iranian": [
+    "واکسن"
+   ],
+   "romanized": [
+    "waksin"
+   ],
+   "domain": "health",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000051",
+   "lemma": "حفظ‌الصحه",
+   "variants": [],
+   "english": [
+    "hygiene"
+   ],
+   "iranian": [
+    "بهداشت"
+   ],
+   "romanized": [
+    "hefz-ul-seha"
+   ],
+   "domain": "health",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000052",
+   "lemma": "صحت",
+   "variants": [],
+   "english": [
+    "health"
+   ],
+   "iranian": [
+    "سلامت",
+    "تندرستی"
+   ],
+   "romanized": [
+    "sehat"
+   ],
+   "domain": "health",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000053",
+   "lemma": "کمپیوتر",
+   "variants": [],
+   "english": [
+    "computer"
+   ],
+   "iranian": [
+    "کامپیوتر",
+    "رایانه"
+   ],
+   "romanized": [
+    "kampyutar"
+   ],
+   "domain": "technology",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000054",
+   "lemma": "انترنت",
+   "variants": [],
+   "english": [
+    "internet"
+   ],
+   "iranian": [
+    "اینترنت"
+   ],
+   "romanized": [
+    "entarnet"
+   ],
+   "domain": "technology",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000055",
+   "lemma": "مبایل",
+   "variants": [
+    "موبایل"
+   ],
+   "english": [
+    "mobile phone"
+   ],
+   "iranian": [
+    "تلفن همراه",
+    "گوشی"
+   ],
+   "romanized": [
+    "mobail"
+   ],
+   "domain": "technology",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000056",
+   "lemma": "تیلفون",
+   "variants": [
+    "تلیفون"
+   ],
+   "english": [
+    "telephone"
+   ],
+   "iranian": [
+    "تلفن"
+   ],
+   "romanized": [
+    "telefun",
+    "tilifoon"
+   ],
+   "domain": "technology",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000057",
+   "lemma": "موتر",
+   "variants": [],
+   "english": [
+    "car"
+   ],
+   "iranian": [
+    "ماشین",
+    "خودرو"
+   ],
+   "romanized": [
+    "motar",
+    "moter"
+   ],
+   "domain": "transport",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000058",
+   "lemma": "طیاره",
+   "variants": [],
+   "english": [
+    "airplane"
+   ],
+   "iranian": [
+    "هواپیما"
+   ],
+   "romanized": [
+    "tayara",
+    "tayyara"
+   ],
+   "domain": "transport",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000059",
+   "lemma": "میدان هوایی",
+   "variants": [],
+   "english": [
+    "airport"
+   ],
+   "iranian": [
+    "فرودگاه"
+   ],
+   "romanized": [
+    "maidan-e hawayi"
+   ],
+   "domain": "transport",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000060",
+   "lemma": "بایسکل",
+   "variants": [],
+   "english": [
+    "bicycle"
+   ],
+   "iranian": [
+    "دوچرخه"
+   ],
+   "romanized": [
+    "baisikal",
+    "baysikel"
+   ],
+   "domain": "transport",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000061",
+   "lemma": "بس",
+   "variants": [],
+   "english": [
+    "bus"
+   ],
+   "iranian": [
+    "اتوبوس"
+   ],
+   "romanized": [
+    "bas"
+   ],
+   "domain": "transport",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000062",
+   "lemma": "تکسی",
+   "variants": [],
+   "english": [
+    "taxi"
+   ],
+   "iranian": [
+    "تاکسی"
+   ],
+   "romanized": [
+    "taksi"
+   ],
+   "domain": "transport",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000063",
+   "lemma": "تکت",
+   "variants": [],
+   "english": [
+    "ticket",
+    "stamp"
+   ],
+   "iranian": [
+    "بلیت",
+    "بلیط"
+   ],
+   "romanized": [
+    "tekat",
+    "tiket"
+   ],
+   "domain": "transport",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000064",
+   "lemma": "سرک",
+   "variants": [],
+   "english": [
+    "road",
+    "street"
+   ],
+   "iranian": [
+    "خیابان",
+    "جاده"
+   ],
+   "romanized": [
+    "sarak"
+   ],
+   "domain": "transport",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000065",
+   "lemma": "لیفت",
+   "variants": [],
+   "english": [
+    "elevator"
+   ],
+   "iranian": [
+    "آسانسور"
+   ],
+   "romanized": [
+    "left"
+   ],
+   "domain": "place",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000066",
+   "lemma": "موزیم",
+   "variants": [],
+   "english": [
+    "museum"
+   ],
+   "iranian": [
+    "موزه"
+   ],
+   "romanized": [
+    "muzeem"
+   ],
+   "domain": "place",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000067",
+   "lemma": "هوتل",
+   "variants": [],
+   "english": [
+    "hotel"
+   ],
+   "iranian": [
+    "هتل"
+   ],
+   "romanized": [
+    "hotal"
+   ],
+   "domain": "place",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000068",
+   "lemma": "رستورانت",
+   "variants": [],
+   "english": [
+    "restaurant"
+   ],
+   "iranian": [
+    "رستوران"
+   ],
+   "romanized": [
+    "restorant"
+   ],
+   "domain": "place",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000069",
+   "lemma": "حویلی",
+   "variants": [],
+   "english": [
+    "yard",
+    "courtyard house"
+   ],
+   "iranian": [
+    "حیاط"
+   ],
+   "romanized": [
+    "hawili",
+    "haweli"
+   ],
+   "domain": "place",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000070",
+   "lemma": "چوکی",
+   "variants": [],
+   "english": [
+    "chair"
+   ],
+   "iranian": [
+    "صندلی"
+   ],
+   "romanized": [
+    "chawki",
+    "chauki"
+   ],
+   "domain": "household",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000071",
+   "lemma": "کلکین",
+   "variants": [],
+   "english": [
+    "window"
+   ],
+   "iranian": [
+    "پنجره"
+   ],
+   "romanized": [
+    "kelkin",
+    "kilkin"
+   ],
+   "domain": "household",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000072",
+   "lemma": "الماری",
+   "variants": [],
+   "english": [
+    "cupboard",
+    "wardrobe"
+   ],
+   "iranian": [
+    "کمد"
+   ],
+   "romanized": [
+    "almari"
+   ],
+   "domain": "household",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000073",
+   "lemma": "کمپل",
+   "variants": [],
+   "english": [
+    "blanket"
+   ],
+   "iranian": [
+    "پتو"
+   ],
+   "romanized": [
+    "kampal"
+   ],
+   "domain": "household",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000074",
+   "lemma": "توشک",
+   "variants": [],
+   "english": [
+    "mattress"
+   ],
+   "iranian": [
+    "تشک"
+   ],
+   "romanized": [
+    "toshak"
+   ],
+   "domain": "household",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000075",
+   "lemma": "بالشت",
+   "variants": [],
+   "english": [
+    "pillow"
+   ],
+   "iranian": [
+    "بالش"
+   ],
+   "romanized": [
+    "balesht"
+   ],
+   "domain": "household",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000076",
+   "lemma": "قالین",
+   "variants": [],
+   "english": [
+    "carpet"
+   ],
+   "iranian": [
+    "قالی",
+    "فرش"
+   ],
+   "romanized": [
+    "qalin"
+   ],
+   "domain": "household",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000077",
+   "lemma": "تشناب",
+   "variants": [],
+   "english": [
+    "bathroom",
+    "toilet"
+   ],
+   "iranian": [
+    "دستشویی",
+    "توالت"
+   ],
+   "romanized": [
+    "tashnab"
+   ],
+   "domain": "household",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000078",
+   "lemma": "نل",
+   "variants": [],
+   "english": [
+    "water tap"
+   ],
+   "iranian": [
+    "شیر آب"
+   ],
+   "romanized": [
+    "nal"
+   ],
+   "domain": "household",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000079",
+   "lemma": "گیلاس",
+   "variants": [],
+   "english": [
+    "drinking glass"
+   ],
+   "iranian": [
+    "لیوان"
+   ],
+   "romanized": [
+    "gilas",
+    "gelas"
+   ],
+   "domain": "household",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000080",
+   "lemma": "کچالو",
+   "variants": [],
+   "english": [
+    "potato"
+   ],
+   "iranian": [
+    "سیب‌زمینی"
+   ],
+   "romanized": [
+    "kachalu",
+    "kachaloo"
+   ],
+   "domain": "food",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000081",
+   "lemma": "بادنجان رومی",
+   "variants": [
+    "بانجان رومی"
+   ],
+   "english": [
+    "tomato"
+   ],
+   "iranian": [
+    "گوجه‌فرنگی"
+   ],
+   "romanized": [
+    "badenjan-e rumi",
+    "banjan-e rumi"
+   ],
+   "domain": "food",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000082",
+   "lemma": "بادرنگ",
+   "variants": [],
+   "english": [
+    "cucumber"
+   ],
+   "iranian": [
+    "خیار"
+   ],
+   "romanized": [
+    "badrang"
+   ],
+   "domain": "food",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000083",
+   "lemma": "زردک",
+   "variants": [],
+   "english": [
+    "carrot"
+   ],
+   "iranian": [
+    "هویج"
+   ],
+   "romanized": [
+    "zardak"
+   ],
+   "domain": "food",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000084",
+   "lemma": "تربوز",
+   "variants": [],
+   "english": [
+    "watermelon"
+   ],
+   "iranian": [
+    "هندوانه"
+   ],
+   "romanized": [
+    "tarbuz",
+    "tarbooz"
+   ],
+   "domain": "food",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000085",
+   "lemma": "ناک",
+   "variants": [],
+   "english": [
+    "pear"
+   ],
+   "iranian": [
+    "گلابی"
+   ],
+   "romanized": [
+    "nak",
+    "naak"
+   ],
+   "domain": "food",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000086",
+   "lemma": "مسکه",
+   "variants": [],
+   "english": [
+    "butter"
+   ],
+   "iranian": [
+    "کره"
+   ],
+   "romanized": [
+    "maska"
+   ],
+   "domain": "food",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000087",
+   "lemma": "مرچ",
+   "variants": [],
+   "english": [
+    "pepper"
+   ],
+   "iranian": [
+    "فلفل"
+   ],
+   "romanized": [
+    "morch",
+    "murch"
+   ],
+   "domain": "food",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000088",
+   "lemma": "کاکا",
+   "variants": [],
+   "english": [
+    "paternal uncle"
+   ],
+   "iranian": [
+    "عمو"
+   ],
+   "romanized": [
+    "kaka"
+   ],
+   "domain": "family",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000089",
+   "lemma": "ماما",
+   "variants": [],
+   "english": [
+    "maternal uncle"
+   ],
+   "iranian": [
+    "دایی"
+   ],
+   "romanized": [
+    "mama"
+   ],
+   "domain": "family",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000090",
+   "lemma": "پدرکلان",
+   "variants": [],
+   "english": [
+    "grandfather"
+   ],
+   "iranian": [
+    "پدربزرگ"
+   ],
+   "romanized": [
+    "padarkalan"
+   ],
+   "domain": "family",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000091",
+   "lemma": "مادرکلان",
+   "variants": [],
+   "english": [
+    "grandmother"
+   ],
+   "iranian": [
+    "مادربزرگ"
+   ],
+   "romanized": [
+    "madarkalan"
+   ],
+   "domain": "family",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000092",
+   "lemma": "پیسه",
+   "variants": [],
+   "english": [
+    "money"
+   ],
+   "iranian": [
+    "پول"
+   ],
+   "romanized": [
+    "paisa"
+   ],
+   "domain": "commerce",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000093",
+   "lemma": "بوت",
+   "variants": [],
+   "english": [
+    "shoe"
+   ],
+   "iranian": [
+    "کفش"
+   ],
+   "romanized": [
+    "boot",
+    "but"
+   ],
+   "domain": "clothing",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000094",
+   "lemma": "پتلون",
+   "variants": [],
+   "english": [
+    "trousers"
+   ],
+   "iranian": [
+    "شلوار"
+   ],
+   "romanized": [
+    "patlun",
+    "patloon"
+   ],
+   "domain": "clothing",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000095",
+   "lemma": "دریشی",
+   "variants": [],
+   "english": [
+    "suit"
+   ],
+   "iranian": [
+    "کت و شلوار"
+   ],
+   "romanized": [
+    "dreshi",
+    "dereshi"
+   ],
+   "domain": "clothing",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000096",
+   "lemma": "دستکول",
+   "variants": [],
+   "english": [
+    "handbag"
+   ],
+   "iranian": [
+    "کیف دستی"
+   ],
+   "romanized": [
+    "dastkol"
+   ],
+   "domain": "clothing",
+   "listed": false,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000097",
+   "lemma": "پیشک",
+   "variants": [],
+   "english": [
+    "cat"
+   ],
+   "iranian": [
+    "گربه"
+   ],
+   "romanized": [
+    "peshak"
+   ],
+   "domain": "general",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000098",
+   "lemma": "کلان",
+   "variants": [],
+   "english": [
+    "big"
+   ],
+   "iranian": [
+    "بزرگ"
+   ],
+   "romanized": [
+    "kalan"
+   ],
+   "domain": "general",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000099",
+   "lemma": "خزان",
+   "variants": [],
+   "english": [
+    "autumn"
+   ],
+   "iranian": [
+    "پاییز"
+   ],
+   "romanized": [
+    "khazan"
+   ],
+   "domain": "general",
+   "listed": true,
+   "status": "unverified"
+  },
+  {
+   "id": "prs_000100",
+   "lemma": "چاشت",
+   "variants": [],
+   "english": [
+    "noon"
+   ],
+   "iranian": [
+    "ظهر"
+   ],
+   "romanized": [
+    "chasht"
+   ],
+   "domain": "general",
+   "listed": true,
+   "status": "unverified"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "prs_expr_0001",
+   "expression": "مانده نباشی",
+   "literal": "May you not be tired.",
+   "meaning": "A friendly greeting that acknowledges someone's effort.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0002",
+   "expression": "زنده باشی",
+   "literal": "May you be alive.",
+   "meaning": "Thank you; bless you.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0003",
+   "expression": "خانه‌ات آباد",
+   "literal": "May your house prosper.",
+   "meaning": "Warm thanks.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0004",
+   "expression": "به چشم",
+   "literal": "On my eye.",
+   "meaning": "Certainly; gladly.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0005",
+   "expression": "نام خدا",
+   "literal": "Name of God.",
+   "meaning": "An expression of admiration, also meant to ward off the evil eye.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0006",
+   "expression": "خیر باشد",
+   "literal": "May it be good.",
+   "meaning": "I hope nothing is wrong; what is the matter?",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0007",
+   "expression": "قطره قطره دریا می‌شود",
+   "literal": "Drop by drop it becomes a river.",
+   "meaning": "Small efforts add up.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0008",
+   "expression": "دل به دل راه دارد",
+   "literal": "Heart has a road to heart.",
+   "meaning": "Feelings are mutual.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0009",
+   "expression": "زیر کاسه نیم‌کاسه است",
+   "literal": "Under the bowl there is a half-bowl.",
+   "meaning": "Something is being hidden.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0010",
+   "expression": "یک دست صدا ندارد",
+   "literal": "One hand has no sound.",
+   "meaning": "Cooperation is needed to achieve anything.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0011",
+   "expression": "کوه به کوه نمی‌رسد، آدم به آدم می‌رسد",
+   "literal": "Mountain does not reach mountain; person reaches person.",
+   "meaning": "People may well meet again.",
+   "status": "unverified"
+  },
+  {
+   "id": "prs_expr_0012",
+   "expression": "صبر تلخ است ولی بر شیرین دارد",
+   "literal": "Patience is bitter but has sweet fruit.",
+   "meaning": "Patience is rewarded.",
+   "status": "unverified"
+  }
+ ]
+}

@@ -26,10 +26,12 @@ Newest last. Each entry says what was decided, why, and what would change it.
 
 **D12. Spending is off by default.** Non-local endpoints need explicit consent and prices in the config, and a run stops before the first call if its worst case exceeds the limit.
 
-**D13. Not built yet, and not stubbed.** Anthropic, Gemini and in-process Transformers adapters, `simulate`, the website and the paper belong to later phases. Commands that do not exist are not listed.
+**D13. Not built yet, and not stubbed.** Anthropic, Gemini and in-process Transformers adapters, `simulate` and the paper belong to later phases. Commands that do not exist are not listed.
 
 **D14. Apache-2.0 for code, CC BY 4.0 for original data and documentation.** Chosen by the author on 2026-12-29. The first public commits, for about an hour, used a MIT Non-AI licence instead; the author replaced it so that the project is open source.
 
 **D15. Numeric tasks allow working (2026-12-29).** The first smoke test asked for a bare number, and the model missed the same shopping sum in all four languages, English included. That measured mental arithmetic. Prompts now allow working and ask for a marked final answer.
 
 **D16. Reference answers must pass their own scoring.** The smoke test marked a correct English answer wrong, because the key listed "photo" but not "photograph". `validate-data` now rejects such keys.
+
+**D17. Early website, eight pages instead of fourteen.** The author asked for it before Phase 6. Pages that would have been empty (model comparison, economics) are short "not measured yet" notes instead. All numbers are exported from stored files, and CI fails if they are out of date. Dari interface text is AI-drafted and says so on the page.

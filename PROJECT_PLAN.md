@@ -8,7 +8,7 @@
 | 3 | Pilot experiments | **Blocked on native-speaker review.** Local smoke test only |
 | 4 | Expansion towards 200 tasks, more providers, human ratings | Not started |
 | 5 | Economic simulation and policy notes | Not started |
-| 6 | Website and dataset explorer | Not started |
+| 6 | Website and dataset explorer | First version live; grows with real results |
 | 7 | Release audits and paper | Not started |
 
 ## What each remaining phase needs

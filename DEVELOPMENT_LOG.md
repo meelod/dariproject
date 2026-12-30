@@ -15,3 +15,4 @@
 - Reran the 80 prompts after the fixes. Scores were at or near the maximum ([details](experiments/SMOKE_TEST.md)).
 - The author chose a public repository under a no-AI-training licence, then changed it to open-source licences the same day (D14).
 - Run records now store relative paths, so they do not reveal local folder names.
+- Built the website and published it with GitHub Pages at meelodwaheed.com/dariproject.

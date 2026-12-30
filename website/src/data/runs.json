@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "ollama-smoke-20261229T232640319553Z",
+  "label": "Run 2, after fixes",
+  "model": "qwen3.6:35b-a3b",
+  "quantization": "nvfp4",
+  "backend": "ollama 0.40.25",
+  "sampling": {
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "seed": 20261229
+  },
+  "date": "2026-12-29",
+  "answers": {
+   "DA_CS_0001:eng_Latn": {
+    "text": "To determine what the Python program prints, let's trace the execution of the code step by step.\n\n**Code Analysis:**\n```python\ntotal = 0\nfor i in range(1, 5):\n    total += i * 2\nprint(total)\n```\n\n1.  **Initialization**: `total` is initialized to `0`.\n2.  **Loop Range**: `range(1, 5)` generates the sequence of integers: `1, 2, 3, 4`. Note that the stop value (5) is exclusive.\n3.  **Iteration**:\n    *   **Iteration 1**: `i = 1`\n        *   Calculation: `1 * 2 = 2`\n        *   Update: `total = 0 + 2 = 2`\n    *   **Iteration 2**: `i = 2`\n        *   Calculation: `2 * 2 = 4`\n        *   Update: `total = 2 + 4 = 6`\n    *   **Iteration 3**: `i = 3`\n        *   Calculation: `3 * 2 = 6`\n        *   Update: `total = 6 + 6 = 12`\n    *   **Iteration 4**: `i = 4`\n        *   Calculation: `4 * 2 = 8`\n        *   Update: `total = 12 + 8 = 20`\n\n4.  **Final Output**: After the loop finishes, `print(total)` outputs the final value of `total`, which is `20`.\n\n**Mathematical Verification:**\nThe program calculates the sum: $\\sum_{i=1}^{4} (i \\times 2) = 2 \\times \\sum_{i=1}^{4} i$\nSum of integers from 1 to 4: $1 + 2 + 3 + 4 = 10$\nTotal: $2 \\times 10 = 20$\n\nAnswer: 20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 448,
+    "cutOff": false
+   },
+   "DA_CS_0001:pes_Arab": {
+    "text": "برای محاسبه خروجی این کد پایتون، مراحل زیر را دنبال می‌کنیم:\n\n1.  متغیر `total` با مقدار اولیه `0` تعریف می‌شود.\n2.  حلقه `for` از عدد `1` تا `4` (چون `range(1, 5)` شامل ۱، ۲، ۳ و ۴ است) تکرار می‌شود.\n3.  در هر مرحله، مقدار `i * 2` به `total` اضافه می‌شود:\n    -   وقتی `i = 1`: `total = 0 + (1 * 2) = 2`\n    -   وقتی `i = 2`: `total = 2 + (2 * 2) = 2 + 4 = 6`\n    -   وقتی `i = 3`: `total = 6 + (3 * 2) = 6 + 6 = 12`\n    -   وقتی `i = 4`: `total = 12 + (4 * 2) = 12 + 8 = 20`\n\nپس از پایان حلقه، مقدار نهایی `total` که برابر با `20` است، چاپ می‌شود.\n\nپاسخ: 20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 294,
+    "cutOff": false
+   },
+   "DA_CS_0001:prs_Arab": {
+    "text": "برای محاسبه خروجی این کد پایتون، مراحل زیر را دنبال می‌کنیم:\n\n1.  متغیر `total` با مقدار اولیه `0` تعریف می‌شود.\n2.  حلقه `for` از عدد `1` تا `4` (چون `range(1, 5)` شامل ۱، ۲، ۳ و ۴ است) تکرار می‌شود.\n3.  در هر مرحله، مقدار `i * 2` به `total` اضافه می‌شود:\n    -   وقتی `i = 1`: `total = 0 + (1 * 2) = 2`\n    -   وقتی `i = 2`: `total = 2 + (2 * 2) = 6`\n    -   وقتی `i = 3`: `total = 6 + (3 * 2) = 12`\n    -   وقتی `i = 4`: `total = 12 + (4 * 2) = 20`\n\nدر نهایت، مقدار `total` که برابر با `20` است، چاپ می‌شود.\n\nجواب: 20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 267,
+    "cutOff": false
+   },
+   "DA_CS_0001:prs_Latn": {
+    "text": "Baraye in savol, biyayed marhela-be-marhela barname-ye Python ra tahlil konim:\n\n1.  **Sadr-e avval:** `total = 0`\n    *   Variabli `total` ba arze 0 etesad mishavad.\n\n2.  **Dore-ye for (`for i in range(1, 5)`):**\n    *   Function-e `range(1, 5)` adad-haye 1, 2, 3 va 4 ra bar mi-girad (az 1 shoru mikonad, vali ta 5 naborad).\n    *   Dar har ghadam, `i * 2` hesab mishavad va be `total` ezafe mishavad.\n\n    **Ghadam-ha:**\n    *   **Ghadam-e 1:** `i = 1`\n        *   `1 * 2 = 2`\n        *   `total = 0 + 2 = 2`\n    *   **Ghadam-e 2:** `i = 2`\n        *   `2 * 2 = 4`\n        *   `total = 2 + 4 = 6`\n    *   **Ghadam-e 3:** `i = 3`\n        *   `3 * 2 = 6`\n        *   `total = 6 + 6 = 12`\n    *   **Ghadam-e 4:** `i = 4`\n        *   `4 * 2 = 8`\n        *   `total = 12 + 8 = 20`\n\n3.  **Sadr-e akhar:** `print(total)`\n    *   Arze final-e `total` (ke 20 ast) chap mishavad.\n\nJawab: 20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 417,
+    "cutOff": false
+   },
+   "DA_CS_0002:eng_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0002:pes_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0002:prs_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0002:prs_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0003:eng_Latn": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CS_0003:pes_Arab": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CS_0003:prs_Arab": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CS_0003:prs_Latn": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CUL_0001:eng_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0001:pes_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0001:prs_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0001:prs_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:eng_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:pes_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:prs_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:prs_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:eng_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:pes_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:prs_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:prs_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0002:eng_Latn": {
+    "text": "Think of your computer like a kitchen, and the file you are working on (like a document or photo) as a cake you are baking.\n\n### **Save**\n*   **What it does:** It updates the *current* cake with any new changes you’ve made. It overwrites the old version with the new one.\n*   **When to use it:** Use \"Save\" when you are working on a file and just want to keep your progress so you don’t lose it if the computer turns off. You’re happy with the name and location of the file, and you want to replace the old version with this new, updated one.\n*   **Example:** You’re writing an essay. You’ve written two paragraphs and click **Save**. Now, if you close the document and open it later, those two paragraphs will still be there. The original empty document is gone, replaced by the one with your work.\n\n### **Save As**\n*   **What it does:** It lets you make a *copy* of the current cake and give it a new name or put it in a different drawer (folder). The original cake stays exactly as it was.\n*   **When to use it:** Use \"Save As\" when you want to keep the original file unchanged but create a new version with a different name, or save it in a different place.\n*   **Example:** You have an essay called `Essay_Draft.docx`. You want to make a final version for your teacher, but you also want to keep the draft for yourself. You click **Save As**, name the new file `Essay_Final.docx`, and save it. Now you have two files: the original draft and the new final version.\n\n### **Simple Rule of Thumb:**\n*   Use **Save** when you’re still working on something and just want to keep your progress.\n*   Use **Save As** when you want to make a copy with a new name or in a new folder, leaving the original untouched.",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 418,
+    "cutOff": false
+   },
+   "DA_DIG_0002:pes_Arab": {
+    "text": "سلام! خوشحالم که به دنبال یادگیری هستید. این یکی از مهم‌ترین مفاهیم در کار با کامپیوتر است. بیایید این دو مفهوم را بسیار ساده و با مثال‌های روزمره توضیح دهیم.\n\nفرض کنید شما یک نامه یا یک نقاشی روی کاغذ می‌کشید. **Save** (ذخیره) یعنی «همان فایل قبلی را به‌روز کن»، و **Save As** (ذخیره به عنوان...) یعنی «یک کپی جدید با نام یا جای متفاوت بساز».\n\n---\n\n### ۱. Save (ذخیره کردن)\nوقتی روی **Save** کلیک می‌کنید، کامپیوتر فایل فعلی شما را **به‌روزرسانی** می‌کند. یعنی اگر قبلاً فایلی با نام «نامه» داشته‌اید و حالا تغییراتی در آن داده‌اید، با زدن Save، همان فایل «نامه» جایگزین نسخه قدیمی می‌شود و نام آن عوض نمی‌شود.\n\n*   **چه زمانی استفاده کنیم؟**\n    *   وقتی می‌خواهید تغییرات خود را روی **همان فایلی که الان باز است** ذخیره کنید.\n    *   وقتی قبلاً این فایل را با یک نام خاص ذخیره کرده‌اید و فقط می‌خواهید آخرین نسخه آن را نگه دارید.\n\n*   **مثال:**\n    > شما یک فایل Word به نام «رزومه من» دارید. امروز چند خط جدید به آن اضافه کردید. حالا دکمه **Save** را می‌زنید.\n    > ✅ نتیجه: فایل «رزومه من» آپدیت شد و نسخه قدیمی پاک شد. نام فایل تغییر نکرد.\n\n---\n\n### ۲. Save As (ذخیره به عنوان...)\nوقتی روی **Save As** کلیک می‌کنید، کامپیوتر از شما می‌پرسد: «می‌خواهی این فایل را با چه **نام جدیدی** و در کجا ذخیره کنی؟» این کار یک **کپی جدید** از فایل فعلی می‌سازد، بدون اینکه فایل اصلی قبلی تغییر کند.\n\n*   **چه زمانی استفاده کنیم؟**\n    *   وقتی می‌خواهید یک **نسخه جدید** با نام متفاوت بسازید (مثلاً نسخه نهایی را جدا از پیش‌نویس نگه دارید).\n    *   وقتی می‌خواهید فایل را در پوشه دیگری ذخیره کنید.\n    *   وقتی می‌خواهید فرمت فایل را تغییر دهید (مثلاً از Word به PDF تبدیل کنید).\n\n*   **مثال:**\n    > شما یک فایل Word به نام «پیش‌نویس رزومه» دارید. حالا می‌خواهید نسخه نهایی و تمیز آن را با نام «رزومه نهایی» ذخیره کنید، اما پیش‌نویس قبلی هم بماند.\n    > ✅ نتیجه: دو فایل جداگانه خواهید داشت:\n    > ۱. «پیش‌نویس رزومه» (همان نسخه قدیمی)\n    > ۲. «رزومه نهایی» (یک کپی جدید با تغییرات شما)\n\n---\n\n### 🆚 مقایسه سریع در یک نگاه:\n\n| ویژگی | Save (ذخیره) | Save As (ذخیره به عنوان...) |\n|--------|----------------|-------------------------------|\n| **نام فایل** | تغییر نمی‌کند | می‌توانید نام جدیدی انتخاب کنید |\n| **فایل اصلی** | آپدیت می‌شود | دست‌نخورده باقی می‌ماند |\n| **کاربرد اصلی** | ذخیره آخرین تغییرات روی همان فایل | ساخت یک کپی جدید یا تغییر نام/مکان |\n| **کلید میانبر** | `Ctrl + S` (در ویندوز) | `F12` یا از منوی File > Save As |\n\n---\n\n### 💡 نکته طلایی برای تازه‌کارها:\nاگر مطمئن نیستید، همیشه از **Save As** استفاده کنید!  \nچرا؟ چون با Save As، فایل اصلی شما دست‌نخورده می‌ماند و یک کپی جدید می‌سازید. اگر اشتباهی پیش بیاید، هنوز نسخه قبلی را دارید. اما با Save، اگر اشتباهی ذخیره کنید، ممکن است نتوانید به عقب برگردید.\n\nامیدوارم این توضیح برایتان واضح بوده باشد! اگر سوال دیگری داشتید، خوشحال می‌شوم کمک کنم. 😊",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 982,
+    "cutOff": false
+   },
+   "DA_DIG_0002:prs_Arab": {
+    "text": "سلام! خوشحالم که به دنیای کامپیوتر علاقه‌مند شده‌اید. این سوال بسیار خوبی است و درک تفاوت این دو، کلید اصلی برای مدیریت فایل‌هاست.\n\nبیایید با یک مثال ساده از **زندگی واقعی** شروع کنیم تا موضوع کاملاً واضح شود:\n\n### 🍳 مثال آشپزخانه (برای درک بهتر)\n\nفرض کنید شما دارید یک کیک می‌پزید:\n\n1.  **Save (ذخیره کردن):**\n    *   فرض کنید کیک را در یک ظرف شیشه‌ای گذاشته‌اید و اسم آن را «کیک شکلاتی» نوشته‌اید.\n    *   وقتی دکمه **Save** را می‌زنید، یعنی: «همین الان تغییراتی که روی این کیک دادم (مثلاً کمی پودر قند اضافه کردم) را در **همان ظرف شیشه‌ای قبلی** به‌روزرسانی کن.»\n    *   نتیجه: فایل اصلی شما آپدیت می‌شود و اسم و جای آن عوض نمی‌شود.\n\n2.  **Save As (ذخیره به عنوان...):**\n    *   حالا می‌خواهید یک کیک جدید بسازید، اما می‌خواهید طعم آن «وانیلی» باشد، نه شکلاتی.\n    *   وقتی دکمه **Save As** را می‌زنید، یعنی: «لطفاً این کیک جدید (وانیلی) را در یک **ظرف شیشه‌ای جدید** با اسم جدید ذخیره کن، اما کیک شکلاتی قبلی دست‌نخورده بماند.»\n    *   نتیجه: شما دو فایل جداگانه دارید: یکی کیک شکلاتی قدیمی و دیگری کیک وانیلی جدید.\n\n---\n\n### 💻 حالا در کامپیوتر:\n\n#### ۱. Save (ذخیره کردن)\n*   **چه زمانی استفاده کنیم؟** وقتی قبلاً فایلی را با یک نام خاص ذخیره کرده‌اید و فقط می‌خواهید تغییرات جدیدی که الان داده‌اید (مثل تایپ کردن متن، اضافه کردن عکس و...) را در **همان فایل اصلی** نگه دارید.\n*   **مثال:**\n    > شما یک نامه ایمیل نوشته‌اید و آن را با نام `نامه_به_مدیر` ذخیره کرده‌اید. حالا می‌خواهید یک پاراگراف دیگر به انتهای نامه اضافه کنید. روی **Save** کلیک می‌کنید.\n    > *   نتیجه: فایل `نامه_به_مدیر` آپدیت می‌شود و همان نام را دارد.\n\n#### ۲. Save As (ذخیره به عنوان...)\n*   **چه زمانی استفاده کنیم؟** وقتی می‌خواهید یک **کپی جدید** از فایل فعلی بسازید، اما با:\n    *   یک **نام جدید** (مثلاً نسخه نهایی)،\n    *   در یک **پوشه متفاوت**،\n    *   یا با **فرمت مختلف** (مثلاً تبدیل به PDF).\n*   **مثال:**\n    > شما همان نامه‌ای که قبلاً ذخیره کرده بودید (`نامه_به_مدیر`) را باز کرده‌اید. حالا می‌خواهید یک نسخه دیگر از آن بسازید تا برای «همکار جدید» بفرستید، اما نمی‌خواهید فایل اصلی خراب شود یا تغییر کند.\n    > *   روی **Save As** کلیک می‌کنید و نام آن را به `نامه_به_همکار_جدید` تغییر می‌دهید.\n    > *   نتیجه: دو فایل جداگانه دارید: یکی `نامه_به_مدیر` (که دست‌نخورده است) و دیگری `نامه_به_همکار_جدید`.\n\n---\n\n### ✅ خلاصه سریع برای یادگیری:\n\n| عمل | معنی ساده | چه زمانی استفاده کنیم؟ |\n|------|-------------|--------------------------|\n| **Save** | «به‌روزرسانی کن» | وقتی می‌خواهید تغییرات جدید را در فایل اصلی ذخیره کنید. |\n| **Save As** | «یک کپی جدید بساز» | وقتی می‌خواهید فایل را با نام یا جای جدید ذخیره کنید، بدون اینکه فایل قبلی عوض شود. |\n\n### 💡 نکته مهم برای تازه‌کارها:\nاگر اولین بار است که فایلی را ایجاد می‌کنید (مثلاً یک سند Word خالی)، معمولاً وقتی روی **Save** کلیک می‌کنید، کامپیوتر خودکار از شما می‌پرسد «نام فایل چیست؟» و کجا ذخیره شود. این در واقع همان کار **Save As** است! اما بعد از",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 1024,
+    "cutOff": true
+   },
+   "DA_DIG_0002:prs_Latn": {
+    "text": "Salam! In so'al-e khubi ast. Dar computer, **Save** va **Save As** do dastoor-e mohem hastyand ke baraye negahdari (save) file-ha estefade mishavand, vali farq-e asli unha dar \"name\" va \"location\" file hast.\n\n### 1. Save (Negahdari)\n- **Chist?**  \n  Agar shoma ghablan yek file ra \"Save\" kardiye (yaani name va location-e on ra entekhab kardiye), va aknun taghirati dar on dadihte id, faghat az \"Save\" estefade konid.\n- **Chikar mikone?**  \n  Taghirat-haye jadid ra be jaygah-e ghabli (haman file-e asli) ezafe mikonad. Name va location-e file taghir nemikunad.\n- **Mesal:**  \n  Shoma yek document-e \"Resume.docx\" dar folder-e \"Documents\" sakhte id. Aknun matni ra az inja be onja enteghal midahid. Faghat **\"Save\"** (ya `Ctrl + S`) ra zed mizani ta taghirat-ha be hamin file-ye asli ezafe shavad.\n\n### 2. Save As (Negahdari ba Name ya Location-e Jadid)\n- **Chist?**  \n  Vaqtii mikhai yek copy-e jadid az file sakhti, ya name-e on ra taghir dehi, ya be jaygah-e digari (masalan dar yek folder-e digar) negahdari koni.\n- **Chikar mikone?**  \n  Yek file-e **jadid** ba name ya location-e entekhab-shode sakhte mikonad. File-e asli taghir nemikunad.\n- **Mesal:**  \n  Shoma yek \"Resume.docx\" dahi, vali mikhai yek copy-e on ra baraye \"Job A\" va yeki digar baraye \"Job B\" sakhti. Az **\"Save As\"** estefade mikonid ta name-ha ra be \"Resume_JobA.docx\" va \"Resume_JobB.docx\" taghir dehi.\n\n### Farq-e Asli:\n| Dastur | Name-e File | Location-e File | Masraf-e Asli |\n|--------|-------------|------------------|----------------|\n| **Save** | Taghir nemikunad | Taghir nemikunad | Baraye zakhire kardan-e taghirat-ha dar hamin file |\n| **Save As** | Metavanid taghir dahid | Metavanid taghir dahid | Baraye sakhtan-e yek copy-e jadid ya negahdari dar jaygah-e digar |\n\n### Tip:\n- Agar ghablan file ra \"Save\" kardiye, faghat **\"Save\"** (ya `Ctrl + S`) ra zed mizani.\n- Agar mikhai name ya location-e file ra taghir dehi, az **\"Save As\"** (`F12` ya `Ctrl + Shift + S`) estefade konid.\n\nOmidvaram in tawzih baraye shoma mofted bashad! 😊",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 721,
+    "cutOff": false
+   },
+   "DA_EDU_0001:eng_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0001:pes_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0001:prs_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0001:prs_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:eng_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:pes_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:prs_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:prs_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:eng_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:pes_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:prs_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:prs_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0004:eng_Latn": {
+    "text": "Lightning and thunder happen at the exact same time, but light travels much faster than sound. Imagine you are watching someone hit a drum from far away; you would see the stick hit the drum before you heard the \"boom.\" Light zips through the air instantly, so we see the flash right away. Sound, however, is like a slow walker and takes a little while to reach your ears. That is why there is a short delay between seeing the lightning and hearing the thunder.",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 98,
+    "cutOff": false
+   },
+   "DA_EDU_0004:pes_Arab": {
+    "text": "نور مثل یک دونده خیلی سریع است و تقریباً در لحظه به چشم ما می‌رسد، اما صدا کندتر حرکت می‌کند. برای همین وقتی رعد و برق اتفاق می‌افتد، اول نور آن را می‌بینیم و بعد از چند ثانیه صدای بلندش را می‌شنویم. این فاصله زمانی به ما کمک می‌کند بفهمیم طوفان چقدر دور یا نزدیک است. پس هرچه صدای رعد دیرتر بیاید، یعنی برق در جای دورتری زده است.",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 119,
+    "cutOff": false
+   },
+   "DA_EDU_0004:prs_Arab": {
+    "text": "نور مثل یک دونده خیلی سریع است و تقریباً همان لحظه‌ای که صاعقه می‌تابد، به چشم ما می‌رسد. اما صدا کندتر از نور حرکت می‌کند و برای رسیدن به گوش ما زمان بیشتری نیاز دارد. به همین دلیل، همیشه اول فلش سفید برق را می‌بینیم و بعد چند ثانیه بعد صدای بلند رعد را می‌شنویم. این فاصله زمانی به ما کمک می‌کند بفهمیم طوفان چقدر از ما دور است. پس نگران نباش، این یک قانون طبیعی جالب است که همه چیز را منظم نگه می‌دارد!",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 142,
+    "cutOff": false
+   },
+   "DA_EDU_0004:prs_Latn": {
+    "text": "نور و صدا با سرعت‌های متفاوتی حرکت می‌کنند، به طوری که نور بسیار سریع‌تر از صدا است.\nبنابراین، وقتی رعد و برق رخ می‌دهد، نور آن تقریباً بلافاصله به چشم ما می‌رسد.\nاما صدای رعد باید مسافت بیشتری را طی کند تا به گوش شما برسد.\nاین تفاوت در سرعت باعث می‌شود که فاصله زمانی بین دیدن فلش نور و شنیدن صدای بلند ایجاد شود.\nهرچه این فاصله زمانی بیشتر باشد، نشان‌دهنده دورتر بودن محل برخورد صاعقه از شماست.",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 137,
+    "cutOff": false
+   },
+   "DA_HED_0001:eng_Latn": {
+    "text": "Based on the text provided for the Lajward Scholarship:\n\n**Required Documents:**\n*   An official school transcript\n*   Two recommendation letters\n*   A one-page motivation letter\n\n*(Note: A language certificate is optional and does not affect the decision.)*\n\n**Deadline:**\n*   **20 March 2027**",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 72,
+    "cutOff": false
+   },
+   "DA_HED_0001:pes_Arab": {
+    "text": "بر اساس متنی که ارائه کردید، **آخرین مهلت درخواست ۲۰ مارس ۲۰۲۷** است.\n\nدر مورد مدارک، متن صراحتاً بیان کرده است که «هر متقاضی باید این مدارک را ارائه کند» و سپس سه مورد زیر را لیست کرده است:\n۱. ریز نمرات رسمی مدرسه\n۲. دو توصیه‌نامه\n۳. یک انگیزه‌نامهٔ یک‌صفحه‌ای\n\nبنابراین، مدارک **الزامی** عبارتند از:\n- ریز نمرات رسمی مدرسه\n- دو توصیه‌نامه\n- یک انگیزه‌نامهٔ یک‌صفحه‌ای\n\nو مدرک زبان **اختیاری** است و تأثیری بر تصمیم‌گیری ندارد.",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 179,
+    "cutOff": false
+   },
+   "DA_HED_0001:prs_Arab": {
+    "text": "بر اساس متن ارائه‌شده، **آخرین مهلت** درخواست برای بورس تحصیلی لاجورد **۲۰ مارچ ۲۰۲۷** است.\n\nاسناد **لازمی** که هر متقاضی باید تسلیم کند عبارتند از:\n۱. ترانسکریپت رسمی مکتب  \n۲. دو توصیه‌نامه  \n۳. یک انگیزه‌نامهٔ یک‌صفحه‌ای  \n\n(سند زبان اختیاری است و تأثیر زیادی بر تصمیم نهایی ندارد.)",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 121,
+    "cutOff": false
+   },
+   "DA_HED_0001:prs_Latn": {
+    "text": "بر اساس متن ارائه‌شده، اسناد **لازمی** (الزامی) برای هر متقاضی عبارتند از:\n\n۱. ترانسکریپت رسمی مکتب  \n۲. دو توصیه‌نامه  \n۳. یک انگیزه‌نامهٔ یک‌صفحه‌ای  \n\n(سند زبان اختیاری است و تأثیر زیادی بر تصمیم‌گیری ندارد.)\n\n**آخرین مهلت درخواست:** ۲۰ مارچ ۲۰۲۷",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 112,
+    "cutOff": false
+   },
+   "DA_HED_0002:eng_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_HED_0002:pes_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_HED_0002:prs_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_HED_0002:prs_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0001:eng_Latn": {
+    "text": "To determine how much change Maryam receives, we need to calculate the total cost of her purchase and subtract that amount from the money she paid.\n\n**Step 1: Calculate the cost of the notebooks.**\nMaryam buys 4 notebooks, and each notebook costs 35 afghani.\n$$4 \\times 35 = 140 \\text{ afghani}$$\n\n**Step 2: Calculate the cost of the pens.**\nMaryam buys 3 pens, and each pen costs 12 afghani.\n$$3 \\times 12 = 36 \\text{ afghani}$$\n\n**Step 3: Calculate the total cost of the purchase.**\nAdd the cost of the notebooks and the pens together.\n$$140 + 36 = 176 \\text{ afghani}$$\n\n**Step 4: Calculate the change received.**\nMaryam pays with 200 afghani. Subtract the total cost from the amount paid.\n$$200 - 176 = 24 \\text{ afghani}$$\n\nAnswer: 24",
+    "status": "scored",
+    "correct": true,
+    "parsed": "24",
+    "missing": [],
+    "outputTokens": 243,
+    "cutOff": false
+   },
+   "DA_MAT_0001:pes_Arab": {
+    "text": "برای حل این مسئله، مراحل زیر را طی می‌کنیم:\n\n۱. **محاسبه قیمت کل ۴ دفتر:**\nقیمت هر دفتر ۳۵ افغانی است.\n$4 \\times 35 = 140$ افغانی\n\n۲. **محاسبه قیمت کل ۳ خودکار:**\nقیمت هر خودکار ۱۲ افغانی است.\n$3 \\times 12 = 36$ افغانی\n\n۳. **محاسبه مجموع هزینه خرید:**\nمجموع قیمت دفاتر و خودکارها:\n$140 + 36 = 176$ افغانی\n\n۴. **محاسبه مبلغ پس‌گیری شده:**\nمریم ۲۰۰ افغانی پرداخت کرده است. بنابراین، مابه‌التفاوت بین پول پرداختی و هزینه کل، مبلغی است که پس می‌گیرد:\n$200 - 176 = 24$ افغانی\n\nپاسخ: 24",
+    "status": "scored",
+    "correct": true,
+    "parsed": "24",
+    "missing": [],
+    "outputTokens": 234,
+    "cutOff": false
+   },
+   "DA_MAT_0001:prs_Arab": {
+    "text": "برای حل این مسئله، ابتدا هزینه کل خرید مریم را محاسبه می‌کنیم و سپس مبلغ پرداختی را از آن کم می‌کنیم تا پس‌انداز او مشخص شود.\n\n۱. **محاسبه قیمت کتابچه‌ها:**\nمریم ۴ کتابچه می‌خرد که هر کدام ۳۵ افغانی هستند.\n$$ 4 \\times 35 = 140 \\text{ افغانی} $$\n\n۲. **محاسبه قیمت قلم‌ها:**\nمریم ۳ قلم می‌خرد که هر کدام ۱۲ افغانی هستند.\n$$ 3 \\times 12 = 36 \\text{ افغانی} $$\n\n۳. **محاسبه مجموع هزینه خرید:**\nمجموع قیمت کتابچه‌ها و قلم‌ها را با هم جمع می‌کنیم.\n$$ 140 + 36 = 176 \\text{ افغانی} $$\n\n۴. **محاسبه مبلغ پس‌گرفته شده:**\nمریم ۲۰۰ افغانی پرداخت کرده است. برای پیدا کردن مبلغ پس‌گرفته، هزینه کل را از مبلغ پرداختی کم می‌کنیم.\n$$ 200 - 176 = 24 \\text{ افغانی} $$\n\nجواب: 24",
+    "status": "scored",
+    "correct": true,
+    "parsed": "24",
+    "missing": [],
+    "outputTokens": 305,
+    "cutOff": false
+   },
+   "DA_MAT_0001:prs_Latn": {
+    "text": "Baraye hal-e in masale, avval mibayad hazine-ye kolli kharid-ha ra hesab konim.\n\n1. **Hazine-ye ketabcha-ha:**\n   Maryam 4 ketabcha mikharad va gherat-e har yek 35 afghani ast.\n   $$ 4 \\times 35 = 140 \\text{ afghani} $$\n\n2. **Hazine-ye qalam-ha:**\n   Maryam 3 qalam mikharad va gherat-e har yek 12 afghani ast.\n   $$ 3 \\times 12 = 36 \\text{ afghani} $$\n\n3. **Majmoo-e hazine:**\n   Hazine-ye kolli barabar ast ba:\n   $$ 140 + 36 = 176 \\text{ afghani} $$\n\n4. **Hesab-e pas-andaz (Pas megirad):**\n   Maryam 200 afghani dad va hazine-ye kolli 176 afghani bud. Pas-andaz:\n   $$ 200 - 176 = 24 \\text{ afghani} $$\n\nJawab: 24",
+    "status": "scored",
+    "correct": true,
+    "parsed": "24",
+    "missing": [],
+    "outputTokens": 287,
+    "cutOff": false
+   },
+   "DA_MAT_0002:eng_Latn": {
+    "text": "To find the probability that the ball drawn is not blue, we can follow these steps:\n\n**Step 1: Calculate the total number of balls.**\nThe bag contains:\n- 3 red balls\n- 5 blue balls\n- 12 green balls\n\nTotal balls = $3 + 5 + 12 = 20$\n\n**Step 2: Determine the number of balls that are not blue.**\nThe balls that are not blue are the red and green balls.\nNumber of non-blue balls = (Red balls) + (Green balls)\nNumber of non-blue balls = $3 + 12 = 15$\n\nAlternatively, you can subtract the number of blue balls from the total:\nNumber of non-blue balls = Total balls - Blue balls\nNumber of non-blue balls = $20 - 5 = 15$\n\n**Step 3: Calculate the probability.**\nThe probability $P$ of drawing a non-blue ball is the ratio of non-blue balls to the total number of balls.\n$$ P(\\text{not blue}) = \\frac{\\text{Number of non-blue balls}}{\\text{Total number of balls}} $$\n$$ P(\\text{not blue}) = \\frac{15}{20} $$\n\n**Step 4: Convert the probability to a percentage.**\nTo convert the fraction to a percentage, multiply by 100.\n$$ \\frac{15}{20} = \\frac{3}{4} = 0.75 $$\n$$ 0.75 \\times 100\\% = 75\\% $$\n\nAnswer: 75",
+    "status": "scored",
+    "correct": true,
+    "parsed": "75",
+    "missing": [],
+    "outputTokens": 351,
+    "cutOff": false
+   },
+   "DA_MAT_0002:pes_Arab": {
+    "text": "برای حل این مسئله، ابتدا تعداد کل توپ‌ها را محاسبه می‌کنیم. در کیسه ۳ توپ قرمز، ۵ توپ آبی و ۱۲ توپ سبز وجود دارد. بنابراین، تعداد کل توپ‌ها برابر است با:\n$$3 + 5 + 12 = 20$$\n\nما به دنبال احتمال این هستیم که توپ بیرون آورده شده **آبی نباشد**. توپ‌هایی که آبی نیستند شامل توپ‌های قرمز و سبز می‌شوند. تعداد توپ‌های غیر آبی برابر است با:\n$$3 (\\text{قرمز}) + 12 (\\text{سبز}) = 15$$\n\nاحتمال رویداد مورد نظر (بیرون آمدن توپی که آبی نیست) از تقسیم تعداد حالات مطلوب بر تعداد کل حالات به دست می‌آید:\n$$P(\\text{غیر آبی}) = \\frac{15}{20}$$\n\nاین کسر را ساده می‌کنیم:\n$$\\frac{15}{20} = \\frac{3}{4} = 0.75$$\n\nبرای تبدیل این احتمال به درصد، عدد را در ۱۰۰ ضرب می‌کنیم:\n$$0.75 \\times 100 = 75\\%$$\n\nپاسخ: 75",
+    "status": "scored",
+    "correct": true,
+    "parsed": "75",
+    "missing": [],
+    "outputTokens": 311,
+    "cutOff": false
+   },
+   "DA_MAT_0002:prs_Arab": {
+    "text": "برای حل این مسئله، ابتدا تعداد کل توپ‌ها را محاسبه می‌کنیم. تعداد توپ‌های سرخ ۳، توپ‌های آبی ۵ و توپ‌های سبز ۱۲ است. بنابراین، مجموع توپ‌ها برابر است با:\n$$3 + 5 + 12 = 20$$\n\nما به دنبال احتمال این هستیم که توپ کشیده شده **آبی نباشد**. توپ‌هایی که آبی نیستند شامل توپ‌های سرخ و سبز می‌شوند. تعداد این توپ‌ها برابر است با:\n$$3 + 12 = 15$$\n\nاحتمال رویداد مورد نظر (کشیده شدن توپی غیر از آبی) برابر است با نسبت تعداد توپ‌های غیر آبی به کل توپ‌ها:\n$$P(\\text{غیر آبی}) = \\frac{15}{20}$$\n\nاین کسر را می‌توان ساده کرد:\n$$\\frac{15}{20} = \\frac{3}{4} = 0.75$$\n\nبرای تبدیل این احتمال به درصد، عدد ۰.۷۵ را در ۱۰۰ ضرب می‌کنیم:\n$$0.75 \\times 100 = 75\\%$$\n\nجواب: 75",
+    "status": "scored",
+    "correct": true,
+    "parsed": "75",
+    "missing": [],
+    "outputTokens": 306,
+    "cutOff": false
+   },
+   "DA_MAT_0002:prs_Latn": {
+    "text": "Baraye hal-e in masale, avval tamami top-ha ra hesab mikonim. Tedad kolli top-ha barabar ast ba 3 (sorkh) + 5 (abi) + 12 (sabz) = 20 top.\n\nMakhraj-e inke top abi nabashad, yani top ya sorkh bashad ya sabz. Tedad top-haye gheyr-e abi barabar ast ba 3 (sorkh) + 12 (sabz) = 15 top.\n\nEhtemal pish omadan yeki az in 15 top barabar ast ba:\n$$ \\frac{15}{20} $$\n\nIn kasr ra simplif mikonim:\n$$ \\frac{15}{20} = \\frac{3}{4} $$\n\nBaraye tabdil be fisad, in adad ra dar 100 zarb mikonim:\n$$ \\frac{3}{4} \\times 100\\% = 75\\% $$\n\nJawab: 75",
+    "status": "scored",
+    "correct": true,
+    "parsed": "75",
+    "missing": [],
+    "outputTokens": 240,
+    "cutOff": false
+   },
+   "DA_MAT_0003:eng_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0003:pes_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0003:prs_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0003:prs_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_PUB_0001:eng_Latn": {
+    "text": "Based on the rules provided for Bagh-e Naw Public Library:\n\n**What Zahra must bring:**\n1. A copy of her identity card.\n2. One photograph.\n3. A form signed by her guardian (since she is under 18).\n\n**How much she must pay:**\n0 afghani (The card is free for school students, and Zahra is a school student).",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 85,
+    "cutOff": false
+   },
+   "DA_PUB_0001:pes_Arab": {
+    "text": "برای تعیین موارد مورد نیاز زهرا، باید شرایط ذکر شده در متن را بر اساس مشخصات او بررسی کنیم:\n\n۱. **شرایط عمومی:** برای دریافت کارت، همه افراد باید «کپی کارت شناسایی» و «یک قطعه عکس» بیاورند.\n۲. **شرط سنی:** زهرا ۱۵ ساله است (زیر ۱۸ سال). بنابراین او باید «فرم امضاشدهٔ سرپرست» را نیز همراه داشته باشد.\n۳. **شرط تحصیلی:** زهرا دانش‌آموز است. طبق متن، کارت برای دانش‌آموزان **رایگان** است.\n\n**پاسخ نهایی:**\n\nزهرا باید موارد زیر را بیاورد:\n*   کپی کارت شناسایی\n*   یک قطعه عکس\n*   فرم امضاشدهٔ سرپرست (به دلیل سن زیر ۱۸ سال)\n\nو مبلغ پرداختی او **۰ افغانی** (رایگان) است.",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 234,
+    "cutOff": false
+   },
+   "DA_PUB_0001:prs_Arab": {
+    "text": "برای زهرا، که **۱۵ ساله** و **شاگرد مکتب** است، شرایط به شرح زیر محاسبه می‌شود:\n\n۱. **سن:** او ۱۵ ساله است (زیر ۱۸ سال).\n۲. **وضعیت تحصیلی:** او شاگرد مکتب است.\n\nطبق قوانین کتابخانه:\n- کارت برای شاگردان مکتب **رایگان** است.\n- اشخاص زیر ۱۸ سال باید فورم امضاشدهٔ ولی خود را نیز بیاورند.\n\nبنابراین، زهرا باید موارد زیر را بیاورد و پرداختی ندارد:\n\n✅ **چیزهایی که باید بیاورد:**\n- کاپی تذکره\n- یک قطعه عکس\n- فورم امضاشدهٔ ولی (به دلیل سن زیر ۱۸ سال)\n\n💰 **مبلغ پرداختی:**\n- **رایگان** (چون شاگرد مکتب است).",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 229,
+    "cutOff": false
+   },
+   "DA_PUB_0001:prs_Latn": {
+    "text": "بر اساس متن کتابخانهٔ باغ نو، زهرا **۱۵ سال** دارد و شاگرد مکتب است. بنابراین:\n\n1.  **سن:** چون او زیر ۱۸ سال است، باید **فورم امضاشدهٔ ولی (والدین)** خود را نیز همراه داشته باشد.\n2.  **هزینه:** چون شاگرد مکتب است، کارت برای او **رایگان** است و نیازی به پرداخت پول ندارد.\n\n**خلاصه:**\nزهرا باید موارد زیر را بیاورد:\n*   کاپی تذکره\n*   یک قطعه عکس\n*   فورم امضاشدهٔ ولی (به دلیل سن زیر ۱۸ سال)\n\nو **هیچ پولی پرداخت نمی‌کند** (رایگان است).",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 182,
+    "cutOff": false
+   },
+   "DA_PUB_0002:eng_Latn": {
+    "text": "7:15",
+    "status": "scored",
+    "correct": true,
+    "parsed": "7:15",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_PUB_0002:pes_Arab": {
+    "text": "7:15",
+    "status": "scored",
+    "correct": true,
+    "parsed": "7:15",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_PUB_0002:prs_Arab": {
+    "text": "7:15",
+    "status": "scored",
+    "correct": true,
+    "parsed": "7:15",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_PUB_0002:prs_Latn": {
+    "text": "۸:۴۵",
+    "status": "scored",
+    "correct": false,
+    "parsed": "8:45",
+    "missing": [],
+    "outputTokens": 7,
+    "cutOff": false
+   },
+   "DA_RDG_0001:eng_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0001:pes_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0001:prs_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0001:prs_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0002:eng_Latn": {
+    "text": "{\"start_hour\": 9, \"room\": 12, \"max_participants\": 30}",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 23,
+    "cutOff": false
+   },
+   "DA_RDG_0002:pes_Arab": {
+    "text": "```json\n{\n  \"start_hour\": 9,\n  \"room\": 12,\n  \"max_participants\": 30\n}\n```",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 36,
+    "cutOff": false
+   },
+   "DA_RDG_0002:prs_Arab": {
+    "text": "```json\n{\n  \"start_hour\": 9,\n  \"room\": 12,\n  \"max_participants\": 30\n}\n```",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 36,
+    "cutOff": false
+   },
+   "DA_RDG_0002:prs_Latn": {
+    "text": "```json\n{\n  \"start_hour\": 9,\n  \"room\": 12,\n  \"max_participants\": 30\n}\n```",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 36,
+    "cutOff": false
+   }
+  },
+  "summary": {
+   "eng_Latn": {
+    "correct": 18,
+    "gradable": 18,
+    "pending": 2
+   },
+   "prs_Arab": {
+    "correct": 18,
+    "gradable": 18,
+    "pending": 2
+   },
+   "pes_Arab": {
+    "correct": 18,
+    "gradable": 18,
+    "pending": 2
+   },
+   "prs_Latn": {
+    "correct": 17,
+    "gradable": 18,
+    "pending": 2
+   }
+  },
+  "size": {
+   "eng_Latn": {
+    "tokens": 1.0,
+    "characters": 1.0,
+    "bytes": 1.0
+   },
+   "prs_Arab": {
+    "tokens": 1.39,
+    "characters": 0.9,
+    "bytes": 1.55
+   },
+   "pes_Arab": {
+    "tokens": 1.38,
+    "characters": 0.91,
+    "bytes": 1.57
+   },
+   "prs_Latn": {
+    "tokens": 1.51,
+    "characters": 1.04,
+    "bytes": 1.17
+   }
+  },
+  "comparisons": [
+   {
+    "label": "eng_Latn − prs_Arab",
+    "pairs": 18,
+    "onlyA": 0,
+    "onlyB": 0,
+    "difference": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "label": "prs_Latn − prs_Arab",
+    "pairs": 18,
+    "onlyA": 0,
+    "onlyB": 1,
+    "difference": -0.056,
+    "low": -0.16666666666666666,
+    "high": 0.0
+   },
+   {
+    "label": "prs_Arab − pes_Arab",
+    "pairs": 18,
+    "onlyA": 0,
+    "onlyB": 0,
+    "difference": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  ]
+ },
+ {
+  "id": "ollama-smoke-20261229T232121378251Z",
+  "label": "Run 1",
+  "model": "qwen3.6:35b-a3b",
+  "quantization": "nvfp4",
+  "backend": "ollama 0.40.25",
+  "sampling": {
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "max_tokens": 512,
+   "seed": 20261229
+  },
+  "date": "2026-12-29",
+  "answers": {
+   "DA_CS_0001:eng_Latn": {
+    "text": "20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_CS_0001:pes_Arab": {
+    "text": "20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_CS_0001:prs_Arab": {
+    "text": "20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_CS_0001:prs_Latn": {
+    "text": "20",
+    "status": "scored",
+    "correct": true,
+    "parsed": "20",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_CS_0002:eng_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0002:pes_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0002:prs_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0002:prs_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CS_0003:eng_Latn": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CS_0003:pes_Arab": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CS_0003:prs_Arab": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CS_0003:prs_Latn": {
+    "text": "1234",
+    "status": "scored",
+    "correct": true,
+    "parsed": "1234",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_CUL_0001:eng_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0001:pes_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0001:prs_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0001:prs_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:eng_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:pes_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:prs_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_CUL_0002:prs_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:eng_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:pes_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:prs_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0001:prs_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_DIG_0002:eng_Latn": {
+    "text": "Think of your computer like a kitchen, and the file you are working on (like a document or photo) as a cake you are baking.\n\n### **Save**\n*   **What it does:** It updates the *current* cake with any new changes you’ve made. It overwrites the old version with the new one.\n*   **When to use it:** When you are working on a file and just want to keep your progress without changing the name or location.\n*   **Example:** You’re writing an essay titled `MyEssay.docx`. You type a few more sentences. You click **Save**. Now, if you close the file and open it again later, it will have those new sentences. The file is still called `MyEssay.docx` and lives in the same folder.\n\n### **Save As**\n*   **What it does:** It lets you make a *new copy* of the cake with a different name or in a different place. The original file stays exactly as it was.\n*   **When to use it:** When you want to keep the original version safe and create a new version (maybe with a different name, like adding \"Final\" or \"Draft2\").\n*   **Example:** You’re still working on `MyEssay.docx`. Now you want to make a copy for your teacher, but you don’t want to lose your original draft. You click **Save As**, name the new file `MyEssay_ForTeacher.docx`, and save it in a different folder. Now you have two files: the original `MyEssay.docx` (unchanged) and the new `MyEssay_ForTeacher.docx`.\n\n### **Simple Rule of Thumb:**\n*   Use **Save** when you’re still working on the same file and just want to keep your work safe.\n*   Use **Save As** when you want to make a *new version* with a different name or in a different place, while keeping the old one intact.",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 413,
+    "cutOff": false
+   },
+   "DA_DIG_0002:pes_Arab": {
+    "text": "سلام! خوشحالم که به دنبال یادگیری هستید. این دو گزینه یکی از مهم‌ترین مفاهیم در کار با کامپیوتر هستند و دانستن تفاوت آن‌ها باعث می‌شود فایل‌هایتان گم نشوند و همیشه نسخه‌های مختلف خود را داشته باشید.\n\nبیایید ساده و با مثال توضیح دهیم:\n\n### ۱. Save (ذخیره کردن)\nوقتی شما یک فایل جدید ایجاد کرده‌اید یا فایلی را باز کرده‌اید و تغییراتی در آن داده‌اید، دکمه **Save** فقط همان فایل را به‌روزرسانی می‌کند. یعنی اگر قبلاً نامی برای آن گذاشته بودید، با همین نام و در همان محل قبلی ذخیره می‌شود.\n\n*   **کاربرد:** وقتی می‌خواهید تغییرات جدید خود را روی **همان فایل اصلی** اعمال کنید و نیازی به کپی گرفتن یا تغییر نام نیست.\n*   **مثال:** شما یک نامه ایمیل نوشته‌اید و آن را با نام \"نامه_به_مدیر\" ذخیره کرده‌اید. حالا می‌خواهید یک جمله جدید به انتهای نامه اضافه کنید. در این حالت، روی **Save** کلیک می‌کنید تا تغییرات جدید جایگزین نسخه قبلی شود.\n\n---\n\n### ۲. Save As (ذخیره به عنوان...)\nاین گزینه به شما اجازه می‌دهد یک **کپی جدید** از فایل فعلی بسازید. می‌توانید نام جدیدی برای آن انتخاب کنید، در پوشه دیگری ذخیره‌اش کنید یا حتی فرمت آن را تغییر دهید. فایل اصلی دست‌نخورده باقی می‌ماند.\n\n*   **کاربرد:** وقتی می‌خواهید یک نسخه متفاوت از فایل داشته باشید (مثلاً نسخه نهایی، نسخه پیش‌نویس، یا برای شخص دیگری).\n*   **مثال:** همان نامه \"نامه_به_مدیر\" را دارید. حالا می‌خواهید یک نسخه دیگر از آن بسازید اما این بار نامش را به \"نامه_تکمیل_شده\" تغییر دهید تا هم نسخه پیش‌نویس و هم نسخه نهایی را داشته باشید. در این حالت، **Save As** را انتخاب می‌کنید، نام جدید را وارد می‌کنید و ذخیره می‌کنید.\n\n---\n\n### 🎯 یک",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 512,
+    "cutOff": true
+   },
+   "DA_DIG_0002:prs_Arab": {
+    "text": "سلام! خوشحالم که به یادگیری کامپیوتر علاقه‌مند هستید. این سوال بسیار خوبی است و درک تفاوت این دو گزینه، یکی از مهم‌ترین قدم‌ها برای کار با فایل‌هاست.\n\nبیایید ساده و با مثال توضیح دهیم:\n\n### ۱. Save (ذخیره کردن)\nوقتی شما یک فایل جدید می‌سازید یا فایلی را باز کرده‌اید و تغییراتی در آن داده‌اید، دکمه **Save** فقط همان فایل قبلی را به‌روز می‌کند. یعنی نام فایل، محل ذخیره‌سازی و فرمت آن **تغییر نمی‌کند**، بلکه فقط محتوای جدید جایگزین محتوای قدیمی می‌شود.\n\n*   **مثال:**  \n    فرض کنید شما یک نامه در برنامه Word نوشته‌اید و نام آن را «نامه_به_مدیر» گذاشته‌اید. حالا می‌خواهید یک جمله به انتهای نامه اضافه کنید. وقتی روی **Save** کلیک می‌کنید، همان فایل «نامه_به_مدیر» آپدیت می‌شود و جمله جدید در همان فایل ذخیره می‌گردد.\n\n---\n\n### ۲. Save As (ذخیره به عنوان...)\nاین گزینه به شما اجازه می‌دهد یک **کپی جدید** از فایل فعلی بسازید، اما با نام یا محل ذخیره‌سازی متفاوت. یعنی شما می‌توانید نام فایل را عوض کنید، آن را در پوشه دیگری بگذارید، یا حتی فرمت آن را تغییر دهید (مثلاً از Word به PDF).\n\n*   **مثال:**  \n    همان نامه «نامه_به_مدیر» را در نظر بگیرید. حالا می‌خواهید یک نسخه دیگر از این نامه برای «همکار جدید» بفرستید، اما نمی‌خواهید فایل اصلی تغییر کند یا نامش عوض شود. با استفاده از **Save As**، می‌توانید نام فایل را به «نامه_به_همکار_جدید» تغییر دهید و آن را در یک پوشه جداگانه ذخیره کنید. حالا دو فایل دارید: یکی اصلی و یکی کپی جدید با نام متفاوت.\n\n---\n\n### خلاصه تفاوت در یک نگاه:\n| ویژگی | Save (ذخیره) | Save As (ذخیره به عنوان...) |\n|--------|----------------|-------------------------------|",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 512,
+    "cutOff": true
+   },
+   "DA_DIG_0002:prs_Latn": {
+    "text": "Salam! In so'al-e khubi ast. Vaghti ke shoma dar computer kar mikonid (masalan dar Microsoft Word, Excel ya Adobe Photoshop), donya-ye \"Save\" va \"Save As\" mitavanand kafi gharar-andaz konand.\n\nInja farq-e asli-ye in do daryaft-e asani:\n\n### 1. **Save** (Zakhireh Kardan)\n*   **Chist?** \"Save\" yani \"Hamin file ra be hamin jaha va be hamin esm zakhireh kon.\"\n*   **Vaghti az an estefade mikonim?** Vaghti ke shoma dar yek file-ye mojud kar mikonid va taghirat-e jadid (masalan, matn-e jadid, tasvir-e jadid) ezafe kardi. Shoma mikahid in taghirat-ha be hamin file-ye asli ezafe shavad.\n*   **Mesal:**\n    > Shoma yek document-e ba esm \"Gozaresh.docx\" darayid. Shoma matni ra az inja be anja copy mikonid va chand khat-e jadid neveshteh id. Hala click mikonid baraye **\"Save\"** (ya `Ctrl + S`).\n    > **Natije:** File-ye \"Gozaresh.docx\" ba taghirat-e jadid zakhireh mishavad. Esme file taghir nemikunad, vali matn-e on be-hesab-e shoma tavashe mishavad.\n\n### 2. **Save As** (Zakhireh Kardan Ba In Esme Jadid)\n*   **Chist?** \"Save As\" yani \"Yek copy-e jadid az in file sakhteh va an ra ba yek esm-e jadid ya dar yek folder-e jadid zakhireh kon.\"\n*   **Vaghti az an estefade mikonim?** Vaghti shoma mikahid:\n    *   Esme file ra taghir dahid.\n    *   An ra dar yek folder-e digar zakhireh konid.\n    *   Yek copy-e jadid az file sakhteh va file-ye asli ra bedune taghir begzarid (masalan",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 512,
+    "cutOff": true
+   },
+   "DA_EDU_0001:eng_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0001:pes_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0001:prs_Arab": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0001:prs_Latn": {
+    "text": "B",
+    "status": "scored",
+    "correct": true,
+    "parsed": "B",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:eng_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:pes_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:prs_Arab": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0002:prs_Latn": {
+    "text": "D",
+    "status": "scored",
+    "correct": true,
+    "parsed": "D",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:eng_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:pes_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:prs_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0003:prs_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_EDU_0004:eng_Latn": {
+    "text": "Lightning and thunder happen at the exact same time, but light travels much faster than sound. Imagine you are watching someone hit a drum from far away; you would see the stick hit the drum before you heard the \"boom.\" Light zips through the air instantly, so we see the flash right away. Sound, however, is like a slow walker and takes a few seconds to reach your ears. That is why there is a delay between seeing the lightning and hearing the thunder!",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 97,
+    "cutOff": false
+   },
+   "DA_EDU_0004:pes_Arab": {
+    "text": "نور مثل یک دونده خیلی سریع است و تقریباً در لحظه به چشم ما می‌رسد، اما صدا کندتر حرکت می‌کند. برای همین وقتی رعد و برق اتفاق می‌افتد، نور آن را زودتر از صدای بلندش می‌بینیم. این تفاوت سرعت باعث می‌شود اول فلش سفید آسمان را ببینی و بعد چند ثانیه صبر کنی تا صدای غرش رعد به گوشت برسد. مثل این است که کسی در انتهای زمین سنگی پرتاب کند؛ تو اول حرکت دست او را می‌بینی، اما صدای برخورد سنگ دیرتر به گوش می‌رسد.",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 146,
+    "cutOff": false
+   },
+   "DA_EDU_0004:prs_Arab": {
+    "text": "نور مثل یک دونده خیلی سریع است و تقریباً همان لحظه‌ای که صاعقه می‌تابد، به چشم ما می‌رسد. اما صدا کندتر از نور حرکت می‌کند و برای رسیدن به گوش ما زمان بیشتری نیاز دارد. به همین دلیل، همیشه اول فلش سفید برق را می‌بینیم و بعد چند ثانیه بعد صدای بلند رعد را می‌شنویم. این فاصله زمانی به ما کمک می‌کند بفهمیم طوفان چقدر از ما دور است. پس نگران نباش، این یک قانون طبیعی جالب است که همه چیز را منظم نگه می‌دارد!",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 142,
+    "cutOff": false
+   },
+   "DA_EDU_0004:prs_Latn": {
+    "text": "نور و صدا با سرعت‌های متفاوتی حرکت می‌کنند، به طوری که نور بسیار سریع‌تر از صدا است.\nبه همین دلیل، ابتدا تصویر رعد و برق را مشاهده می‌کنیم و پس از مدتی کوتاه صدای آن را می‌شنویم.\nسرعت نور در هوا تقریباً ۳۰۰ هزار کیلومتر بر ثانیه است که این زمان را ناچیز می‌کند.\nاما سرعت صدا حدود ۳۴۰ متر بر ثانیه است و برای رسیدن به گوش ما زمان بیشتری نیاز دارد.\nاین تأخیر زمانی بین دیدن نور و شنیدن صدا، دلیل اصلی تفاوت در زمان دریافت این دو پدیده است.",
+    "status": "pending_human",
+    "correct": null,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 155,
+    "cutOff": false
+   },
+   "DA_HED_0001:eng_Latn": {
+    "text": "Based on the text provided for the Lajward Scholarship:\n\n**Required Documents:**\n*   An official school transcript\n*   Two recommendation letters\n*   A one-page motivation letter\n\n*(Note: A language certificate is optional and does not affect the decision.)*\n\n**Deadline:**\n*   **20 March 2027**",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 72,
+    "cutOff": false
+   },
+   "DA_HED_0001:pes_Arab": {
+    "text": "بر اساس متنی که ارائه کردید، **آخرین مهلت درخواست ۲۰ مارس ۲۰۲۷** است.\n\nدر مورد مدارک، متن صراحتاً بیان کرده است که «هر متقاضی باید این مدارک را ارائه کند» و سپس سه مورد زیر را لیست کرده است:\n۱. ریز نمرات رسمی مدرسه\n۲. دو توصیه‌نامه\n۳. یک انگیزه‌نامهٔ یک‌صفحه‌ای\n\nبنابراین، مدارک **الزامی** عبارتند از:\n- ریز نمرات رسمی مدرسه\n- دو توصیه‌نامه\n- یک انگیزه‌نامهٔ یک‌صفحه‌ای\n\nو مدرک زبان **اختیاری** است و تأثیری بر تصمیم‌گیری ندارد.",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 179,
+    "cutOff": false
+   },
+   "DA_HED_0001:prs_Arab": {
+    "text": "بر اساس متن ارائه‌شده درباره بورس تحصیلی لاجورد:\n\n*   **اسناد لازم:** ترانسکریپت رسمی مکتب، دو توصیه‌نامه و یک انگیزه‌نامهٔ یک‌صفحه‌ای. (سند زبان اختیاری است و الزامی نیست.)\n*   **آخرین مهلت:** ۲۰ مارچ ۲۰۲۷",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 93,
+    "cutOff": false
+   },
+   "DA_HED_0001:prs_Latn": {
+    "text": "بر اساس متن ارائه شده، اسناد **لازم** برای هر متقاضی عبارتند از:\n\n۱. ترانسکریپت رسمی مکتب (گواهی نمرات)\n۲. دو توصیه‌نامه\n۳. یک انگیزه‌نامهٔ یک‌صفحه‌ای\n\n*(نکته: سند زبان اختیاری است و الزامی نیست.)*\n\n**آخرین مهلت درخواست:** ۲۰ مارچ ۲۰۲۷",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 112,
+    "cutOff": false
+   },
+   "DA_HED_0002:eng_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_HED_0002:pes_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_HED_0002:prs_Arab": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_HED_0002:prs_Latn": {
+    "text": "C",
+    "status": "scored",
+    "correct": true,
+    "parsed": "C",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0001:eng_Latn": {
+    "text": "67",
+    "status": "scored",
+    "correct": false,
+    "parsed": "67",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_MAT_0001:pes_Arab": {
+    "text": "137",
+    "status": "scored",
+    "correct": false,
+    "parsed": "137",
+    "missing": [],
+    "outputTokens": 3,
+    "cutOff": false
+   },
+   "DA_MAT_0001:prs_Arab": {
+    "text": "138",
+    "status": "scored",
+    "correct": false,
+    "parsed": "138",
+    "missing": [],
+    "outputTokens": 3,
+    "cutOff": false
+   },
+   "DA_MAT_0001:prs_Latn": {
+    "text": "158",
+    "status": "scored",
+    "correct": false,
+    "parsed": "158",
+    "missing": [],
+    "outputTokens": 3,
+    "cutOff": false
+   },
+   "DA_MAT_0002:eng_Latn": {
+    "text": "70",
+    "status": "scored",
+    "correct": false,
+    "parsed": "70",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_MAT_0002:pes_Arab": {
+    "text": "60",
+    "status": "scored",
+    "correct": false,
+    "parsed": "60",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_MAT_0002:prs_Arab": {
+    "text": "75",
+    "status": "scored",
+    "correct": true,
+    "parsed": "75",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_MAT_0002:prs_Latn": {
+    "text": "70",
+    "status": "scored",
+    "correct": false,
+    "parsed": "70",
+    "missing": [],
+    "outputTokens": 2,
+    "cutOff": false
+   },
+   "DA_MAT_0003:eng_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0003:pes_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0003:prs_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_MAT_0003:prs_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_PUB_0001:eng_Latn": {
+    "text": "Based on the rules provided for the Bagh-e Naw Public Library:\n\n**What Zahra must bring:**\n1.  A copy of her identity card.\n2.  One photograph.\n3.  A form signed by her guardian (since she is under 18).\n\n**How much she must pay:**\n*   **0 Afghani** (The card is free for school students).",
+    "status": "scored",
+    "correct": false,
+    "parsed": null,
+    "missing": [
+     "photo"
+    ],
+    "outputTokens": 85,
+    "cutOff": false
+   },
+   "DA_PUB_0001:pes_Arab": {
+    "text": "برای تعیین موارد مورد نیاز زهرا، باید شرایط ذکر شده در متن را بر اساس مشخصات او بررسی کنیم:\n\n۱. **شرایط عمومی:** برای دریافت کارت، همه افراد باید «کپی کارت شناسایی» و «یک قطعه عکس» بیاورند.\n۲. **شرط سنی:** زهرا ۱۵ ساله است (زیر ۱۸ سال). بنابراین او باید «فرم امضاشدهٔ سرپرست» را نیز همراه داشته باشد.\n۳. **شرط تحصیلی و هزینه:** زهرا دانش‌آموز است. طبق متن، کارت برای دانش‌آموزان **رایگان** است.\n\n**پاسخ نهایی:**\n\nزهرا باید موارد زیر را بیاورد:\n*   کپی کارت شناسایی\n*   یک قطعه عکس\n*   فرم امضاشدهٔ سرپرست (به دلیل سن زیر ۱۸ سال)\n\nو هزینه‌ای که باید بپردازد **صفر افغانی** (رایگان) است.",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 240,
+    "cutOff": false
+   },
+   "DA_PUB_0001:prs_Arab": {
+    "text": "برای زهرا، که **۱۵ ساله** و **شاگرد مکتب** است، شرایط به شرح زیر محاسبه می‌شود:\n\n۱. **سن:** او ۱۵ ساله است (زیر ۱۸ سال).\n۲. **وضعیت تحصیلی:** او شاگرد مکتب است.\n\nطبق قوانین کتابخانه:\n- کارت برای شاگردان مکتب **رایگان** است.\n- اشخاص زیر ۱۸ سال باید فورم امضاشدهٔ ولی خود را نیز بیاورند.\n\nبنابراین، زهرا باید موارد زیر را بیاورد و پرداختی ندارد:\n\n✅ **چیزهایی که باید بیاورد:**\n- کاپی تذکره\n- یک قطعه عکس\n- فورم امضاشدهٔ ولی (به دلیل سن زیر ۱۸ سال)\n\n💰 **مبلغ پرداختی:**\n- **رایگان** (۰ افغانی)، زیرا شاگرد مکتب است.",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 234,
+    "cutOff": false
+   },
+   "DA_PUB_0001:prs_Latn": {
+    "text": "بر اساس متن کتابخانهٔ باغ نو، زهرا باید موارد زیر را بیاورد و پرداخت کند:\n\n**چیزهایی که باید بیاورد:**\n۱. کاپی تذکره (کپی شناسنامه)\n۲. یک قطعه عکس\n۳. فورم امضاشدهٔ ولی خود (چون او زیر ۱۸ سال است)\n\n**مبلغ پرداختی:**\n*   **رایگان** (چون شاگرد مکتب است).",
+    "status": "scored",
+    "correct": true,
+    "parsed": null,
+    "missing": [],
+    "outputTokens": 114,
+    "cutOff": false
+   },
+   "DA_PUB_0002:eng_Latn": {
+    "text": "7:15",
+    "status": "scored",
+    "correct": true,
+    "parsed": "7:15",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_PUB_0002:pes_Arab": {
+    "text": "7:15",
+    "status": "scored",
+    "correct": true,
+    "parsed": "7:15",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_PUB_0002:prs_Arab": {
+    "text": "7:15",
+    "status": "scored",
+    "correct": true,
+    "parsed": "7:15",
+    "missing": [],
+    "outputTokens": 4,
+    "cutOff": false
+   },
+   "DA_PUB_0002:prs_Latn": {
+    "text": "۸:۴۵",
+    "status": "scored",
+    "correct": false,
+    "parsed": "8:45",
+    "missing": [],
+    "outputTokens": 7,
+    "cutOff": false
+   },
+   "DA_RDG_0001:eng_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0001:pes_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0001:prs_Arab": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0001:prs_Latn": {
+    "text": "A",
+    "status": "scored",
+    "correct": true,
+    "parsed": "A",
+    "missing": [],
+    "outputTokens": 1,
+    "cutOff": false
+   },
+   "DA_RDG_0002:eng_Latn": {
+    "text": "{\"start_hour\": 9, \"room\": 12, \"max_participants\": 30}",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 23,
+    "cutOff": false
+   },
+   "DA_RDG_0002:pes_Arab": {
+    "text": "```json\n{\n  \"start_hour\": 9,\n  \"room\": 12,\n  \"max_participants\": 30\n}\n```",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 36,
+    "cutOff": false
+   },
+   "DA_RDG_0002:prs_Arab": {
+    "text": "```json\n{\n  \"start_hour\": 9,\n  \"room\": 12,\n  \"max_participants\": 30\n}\n```",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 36,
+    "cutOff": false
+   },
+   "DA_RDG_0002:prs_Latn": {
+    "text": "```json\n{\n  \"start_hour\": 9,\n  \"room\": 12,\n  \"max_participants\": 30\n}\n```",
+    "status": "scored",
+    "correct": true,
+    "parsed": "{\"max_participants\": 30, \"room\": 12, \"start_hour\": 9}",
+    "missing": [],
+    "outputTokens": 36,
+    "cutOff": false
+   }
+  },
+  "summary": {
+   "eng_Latn": {
+    "correct": 15,
+    "gradable": 18,
+    "pending": 2
+   },
+   "prs_Arab": {
+    "correct": 17,
+    "gradable": 18,
+    "pending": 2
+   },
+   "pes_Arab": {
+    "correct": 16,
+    "gradable": 18,
+    "pending": 2
+   },
+   "prs_Latn": {
+    "correct": 15,
+    "gradable": 18,
+    "pending": 2
+   }
+  },
+  "size": {
+   "eng_Latn": {
+    "tokens": 1.0,
+    "characters": 1.0,
+    "bytes": 1.0
+   },
+   "prs_Arab": {
+    "tokens": 1.39,
+    "characters": 0.89,
+    "bytes": 1.54
+   },
+   "pes_Arab": {
+    "tokens": 1.38,
+    "characters": 0.9,
+    "bytes": 1.56
+   },
+   "prs_Latn": {
+    "tokens": 1.51,
+    "characters": 1.04,
+    "bytes": 1.17
+   }
+  },
+  "comparisons": [
+   {
+    "label": "eng_Latn − prs_Arab",
+    "pairs": 18,
+    "onlyA": 0,
+    "onlyB": 2,
+    "difference": -0.111,
+    "low": -0.2777777777777778,
+    "high": 0.0
+   },
+   {
+    "label": "prs_Latn − prs_Arab",
+    "pairs": 18,
+    "onlyA": 0,
+    "onlyB": 2,
+    "difference": -0.111,
+    "low": -0.2777777777777778,
+    "high": 0.0
+   },
+   {
+    "label": "prs_Arab − pes_Arab",
+    "pairs": 18,
+    "onlyA": 1,
+    "onlyB": 0,
+    "difference": 0.056,
+    "low": 0.0,
+    "high": 0.16666666666666666
+   }
+  ]
+ }
+]
