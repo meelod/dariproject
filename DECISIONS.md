@@ -28,7 +28,7 @@ Newest last. Each entry says what was decided, why, and what would change it.
 
 **D13. Not built yet, and not stubbed.** Anthropic, Gemini and in-process Transformers adapters, `simulate`, the website and the paper belong to later phases. Commands that do not exist are not listed.
 
-**D14. MIT Non-AI licence for everything original.** Chosen by the author, replacing the planned Apache-2.0 and CC BY 4.0. An added permission keeps evaluation, AI-assisted reading and run-time use allowed. The cost: the project is source-available, not open source, which may deter some contributors, venues and downstream users, and prevents Digital Public Good recognition based on open licensing.
+**D14. Apache-2.0 for code, CC BY 4.0 for original data and documentation.** Chosen by the author on 2026-12-29. The first public commits, for about an hour, used a MIT Non-AI licence instead; the author replaced it so that the project is open source.
 
 **D15. Numeric tasks allow working (2026-12-29).** The first smoke test asked for a bare number, and the model missed the same shopping sum in all four languages, English included. That measured mental arithmetic. Prompts now allow working and ask for a marked final answer.
 

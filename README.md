@@ -1,6 +1,6 @@
 # DariKit and DariAccess
 
-Two source-available Python projects that ask one question: do people get comparable help from AI systems whatever language they write in?
+Two open-source Python projects that ask one question: do people get comparable help from AI systems whatever language they write in?
 
 - **[DariKit](packages/darikit/README.md)** processes Afghan Dari text: normalization, tokenization, and a lexicon that records where each entry came from.
 - **[DariAccess](packages/dariaccess/README.md)** gives a language model the same practical task in English, Afghan Dari, Iranian Persian and Romanized Dari, and compares the outcomes task by task.
@@ -58,4 +58,4 @@ Dari speakers can help without writing code: see [CONTRIBUTING.md](CONTRIBUTING.
 
 ## License
 
-**No AI training.** Original code, data and documentation are under the [MIT Non-AI License](LICENSE). You may use, change and share them, but not train or fine-tune models on them. Evaluating a model on the benchmark, and asking an AI assistant to read or review the repository, are allowed. Because of this restriction it is not open source under the usual definition. See [DATA_LICENSES.md](DATA_LICENSES.md) for third-party material.
+Code is under [Apache-2.0](LICENSE). The original data and documentation are under [CC BY 4.0](LICENSE-DATA): use them freely, with credit. See [DATA_LICENSES.md](DATA_LICENSES.md) for third-party material.

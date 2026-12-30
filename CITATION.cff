@@ -3,6 +3,7 @@ message: "Pre-release research software. If you use it, please cite this reposit
 title: "DariKit and DariAccess"
 abstract: "Afghan Dari text processing, and paired task-level evaluation of language model access across English, Afghan Dari, Iranian Persian and Romanized Dari. Language content is unverified."
 type: software
+license: Apache-2.0
 authors:
   - family-names: Waheed
     given-names: Meelod

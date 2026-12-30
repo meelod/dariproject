@@ -106,4 +106,4 @@ If you speak Dari, corrections are the most useful contribution you can make. Yo
 
 An entry can leave `unverified` only when a reviewer id is recorded. Use a pseudonymous id, not a name. If you disagree with an earlier reviewer, set the status to `disputed` and keep both ids.
 
-Code and lexicon are under the [MIT Non-AI License](LICENSE): AI training on them is not allowed.
+Code is under [Apache-2.0](LICENSE). The lexicon is under [CC BY 4.0](LICENSE-DATA).

@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Afghan Dari text processing: offset-preserving normalization, tokenization and a provenance-tracked lexicon."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "LicenseRef-MIT-NON-AI"
-license-files = ["LICENSE"]
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-DATA"]
 authors = [{ name = "Meelod Waheed" }]
 keywords = ["dari", "persian", "nlp", "afghanistan", "prs"]
 classifiers = [

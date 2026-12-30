@@ -22,7 +22,7 @@ Checked 2026-12-29. This is a working record, not legal advice. "Copied here" st
 
 ## Rules
 1. No licence means no copying.
-2. CC BY-SA material never enters our files, because its share-alike terms conflict with our Non-AI licence.
+2. CC BY-SA material never enters a CC BY 4.0 file.
 3. Individual word meanings are facts, but a *compiled list* can be protected. Entries must be written independently; outside lists only corroborate.
 4. Record source, licence and access date for every external item before merging it.
 5. Ask before reusing anything that quotes identifiable social-media users.

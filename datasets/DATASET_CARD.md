@@ -26,4 +26,4 @@
 - Translated tasks may differ in difficulty between conditions.
 - The tasks were chosen to cover domains, not sampled from real needs.
 
-**Licence.** MIT Non-AI: no use for AI training; evaluation is allowed. See [DATA_LICENSES.md](../DATA_LICENSES.md).
+**Licence.** CC BY 4.0. See [DATA_LICENSES.md](../DATA_LICENSES.md).

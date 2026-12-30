@@ -31,7 +31,7 @@ make check
 Add tests for behaviour you change, keep type annotations complete, and never commit credentials. Do not commit fabricated results, citations or reviewer names, even as placeholders.
 
 ## Licensing of contributions
-Code and data are contributed under the repository's [MIT Non-AI License](LICENSE), which forbids AI training. By contributing you confirm that you have the right to do so.
+Code is contributed under [Apache-2.0](LICENSE), and data and documentation under [CC BY 4.0](LICENSE-DATA). By contributing you confirm that you have the right to do so.
 
 ## Corrections and removal
 Anyone may ask for content to be corrected or removed. See [GOVERNANCE.md](GOVERNANCE.md).

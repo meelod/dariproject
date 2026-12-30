@@ -32,4 +32,4 @@ Two open-ended tasks per condition await human rating.
 
 ## About the stored files
 
-Folder paths in the manifests were changed from absolute to relative before publication. The data file has changed since both runs: for run 1, the answer key and licence label; for run 2, only the licence label. The tool therefore refuses to rescore either run, although their stored scores and reports remain readable.
+Folder paths in the manifests were changed from absolute to relative before publication. The answer key changed after run 1, so the tool refuses to rescore that run, although its stored scores and report remain readable. Run 2 used the current data file.

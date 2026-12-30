@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Paired, task-level evaluation of LLM access across English, Afghan Dari, Iranian Persian and Romanized Dari."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "LicenseRef-MIT-NON-AI"
+license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{ name = "Meelod Waheed" }]
 keywords = ["llm", "evaluation", "dari", "persian", "benchmark"]
