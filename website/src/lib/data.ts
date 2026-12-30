@@ -1,3 +1,4 @@
+import findingsJson from "@/data/findings.json";
 import lexiconJson from "@/data/lexicon.json";
 import runsJson from "@/data/runs.json";
 import tasksJson from "@/data/tasks.json";
@@ -77,6 +78,37 @@ export interface Expression {
   status: string;
 }
 
+export interface Reading {
+  model: string;
+  questions: number;
+  correct: Record<string, number>;
+  gap: { difference: number; low: number; high: number };
+}
+
+export interface Choice {
+  dari: number;
+  iranian: number;
+  both: number;
+  neither: number;
+}
+
+export interface Findings {
+  readingSingle: Reading[];
+  readingBatch: Reading[];
+  languages: { code: string; correct: number; questions: number; difference?: number; low?: number; high?: number }[];
+  writing: Record<"qwen" | "qwenInstructed" | "qwenIranian" | "claude", Choice>;
+  words: { dari: string; iranian: string; english: string; cases: number; qwen: number; claude: number }[];
+  markers: {
+    sentences: number;
+    dari_markers: number;
+    iranian_markers: number;
+    texts: Record<string, { dari: number; iranian: number }>;
+  };
+  tokens: { model: string; sentences: number; tokens: Record<string, number> };
+  tokensPerCorrect: Record<string, number>;
+}
+
+export const findings = findingsJson as unknown as Findings;
 export const tasks = tasksJson as unknown as Task[];
 export const runs = runsJson as unknown as Run[];
 export const lexicon = lexiconJson as unknown as { entries: Entry[]; expressions: Expression[] };

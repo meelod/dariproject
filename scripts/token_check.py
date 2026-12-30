@@ -9,6 +9,7 @@ per line. Get them from their source: they are not copied into this repository.
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 import httpx
@@ -28,6 +29,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("flores_dir", type=Path)
     parser.add_argument("--model", required=True)
+    parser.add_argument("--output", type=Path)
     parser.add_argument("--sentences", type=int, default=300)
     parser.add_argument("--url", default="http://localhost:11434")
     args = parser.parse_args()
@@ -51,6 +53,15 @@ def main() -> None:
             f"{language}: {sum(tokens)} tokens, {sum(tokens) / sum(english):.2f}x English "
             f"(batches of {BATCH}: {min(ratios):.2f} to {max(ratios):.2f})"
         )
+
+    if args.output:
+        record = {
+            "model": args.model,
+            "sentences": args.sentences,
+            "batch": BATCH,
+            "tokens": {language: sum(tokens) for language, tokens in counts.items()},
+        }
+        args.output.write_text(json.dumps(record, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

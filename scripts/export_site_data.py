@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import sys
 from pathlib import Path
 from typing import Any
@@ -16,6 +17,7 @@ from dariaccess import analysis, runner
 from dariaccess.dataset import load_items
 from dariaccess.metrics import summarize
 from darikit.lexicon import default_lexicon
+from reading_stats import compare
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGET = ROOT / "website" / "src" / "data"
@@ -139,6 +141,94 @@ def lexicon() -> dict[str, Any]:
     }
 
 
+def stored(path: str) -> dict[str, Any]:
+    data: dict[str, Any] = json.loads((ROOT / "experiments" / path).read_text(encoding="utf-8"))
+    return data
+
+
+def reading(path: str, name: str) -> dict[str, Any]:
+    data = stored(f"reading/{path}.json")
+    key = data["key"]
+    gap = compare(data, "eng_Latn", "prs_Arab", random.Random(0))
+    return {
+        "model": name,
+        "questions": len(key),
+        "correct": {
+            language: sum(answers[q] == a for q, a in key.items())
+            for language, answers in data["replies"].items()
+        },
+        "gap": {k: round(gap[k], 1) for k in ("difference", "low", "high")},
+    }
+
+
+def languages() -> list[dict[str, Any]]:
+    """Every passage language on the shared 450 questions, against Dari."""
+    data = stored("reading/qwen3.6-35b-a3b_languages.json")
+    full = stored("reading/qwen3.6-35b-a3b.json")["replies"]
+    for code in ("eng_Latn", "prs_Arab", "pes_Arab"):
+        data["replies"][code] = full[code]
+    rows = []
+    for code, answers in data["replies"].items():
+        row: dict[str, Any] = {
+            "code": code,
+            "correct": sum(answers[q] == a for q, a in data["key"].items()),
+            "questions": len(data["key"]),
+        }
+        if code != "prs_Arab":
+            versus = compare(data, "prs_Arab", code, random.Random(0), draws=3000)
+            row |= {k: round(versus[k], 1) for k in ("difference", "low", "high")}
+        rows.append(row)
+    return sorted(rows, key=lambda row: -row["correct"])
+
+
+def findings() -> dict[str, Any]:
+    requests = {
+        "qwen": "qwen_words_asked-dari",
+        "qwenInstructed": "qwen_words_asked-dari-instructed",
+        "qwenIranian": "qwen_words_asked-iranian",
+        "claude": "claude_words_asked-dari",
+    }
+    choices = {name: stored(f"writing/{file}.json") for name, file in requests.items()}
+    lexicon = {e.lemma: e for e in default_lexicon().entries}
+    counts = {lemma: sum(c.values()) for lemma, c in choices["qwen"]["by_word"].items()}
+    batch = stored("reading/qwen3.6-35b-a3b_batch.json")
+    return {
+        "readingSingle": [
+            reading("qwen3.6-35b-a3b", "Qwen 3.6 35B"),
+            reading("phi3-mini", "Phi-3 Mini"),
+        ],
+        "readingBatch": [
+            reading("claude-opus-5.6_batch", "Claude Opus 5.6"),
+            reading("qwen3.6-35b-a3b_batch", "Qwen 3.6 35B"),
+        ],
+        "languages": languages(),
+        "writing": {
+            name: {k: c["total"].get(k, 0) for k in ("dari", "iranian", "both", "neither")}
+            for name, c in choices.items()
+        },
+        "words": [
+            {
+                "dari": lemma,
+                "iranian": lexicon[lemma].iranian_persian_equivalents[0],
+                "english": lexicon[lemma].english_glosses[0],
+                "cases": counts[lemma],
+                "qwen": choices["qwen"]["by_word"][lemma].get("dari", 0),
+                "claude": choices["claude"]["by_word"][lemma].get("dari", 0),
+            }
+            for lemma in sorted(counts, key=lambda lemma: (-counts[lemma], lemma))
+        ],
+        "markers": stored("writing/marker_words.json"),
+        "tokens": stored("tokens/qwen3.6-35b-a3b.json"),
+        "tokensPerCorrect": {
+            language: round(
+                sum(batch["tokens_in_out"][language])
+                / sum(answers[q] == a for q, a in batch["key"].items())
+            )
+            for language, answers in batch["replies"].items()
+        },
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="compare without writing")
@@ -147,6 +237,7 @@ def main() -> int:
         "tasks.json": tasks(),
         "runs.json": [run(run_id, label) for run_id, label in RUNS.items()],
         "lexicon.json": lexicon(),
+        "findings.json": findings(),
     }
     stale = []
     for name, value in files.items():

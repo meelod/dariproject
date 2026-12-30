@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { CONDITIONS, lexicon, runs, tasks } from "@/lib/data";
+import { CONDITIONS, findings, lexicon, runs, tasks } from "@/lib/data";
 import { useLang, useNames } from "@/lib/i18n";
 import { FourWays } from "@/components/Parts";
 
@@ -9,6 +9,8 @@ export function Home() {
   const { t } = useLang();
   const names = useNames();
   const run = runs[0]!;
+  const { writing } = findings;
+  const cases = Object.values(writing.qwen).reduce((sum, n) => sum + n, 0);
   const bus = tasks.find((task) => task.id === "DA_PUB_0002")!;
   return (
     <div className="sections">
@@ -28,17 +30,32 @@ export function Home() {
           )}
         </p>
         <div className="actions">
-          <Link className="button primary" href="/tasks/">
+          <Link className="button" href="/tasks/">
             {t("Browse all 20 tasks", "دیدن هر ۲۰ سوال")}
           </Link>
           <Link className="button" href="/results/">
-            {t("See the results", "دیدن نتایج")}
+            {t("See the pilot results", "دیدن نتایج آزمایشی")}
           </Link>
         </div>
       </section>
 
       <section className="stack">
-        <h2>{t("Latest test run", "آخرین اجرای آزمایشی")}</h2>
+        <h2>{t("Early findings", "یافته‌های ابتدایی")}</h2>
+        <p>
+          {t(
+            `In a separate test with professionally translated text, one model read Dari well but used Iranian Persian words when asked to write it: in ${writing.qwen.iranian} of ${cases} cases. Another model chose the Dari word in ${writing.claude.dari}. No Dari speaker has reviewed this yet.`,
+            `در یک آزمایش جداگانه با متن ترجمه‌شدهٔ مسلکی، یک مدل دری را خوب خواند، اما وقتی از آن خواستیم به دری بنویسد، در ${writing.qwen.iranian} مورد از ${cases} مورد کلمهٔ فارسی ایران را به کار برد. مدل دیگر در ${writing.claude.dari} مورد کلمهٔ دری را انتخاب کرد. هیچ دری‌زبان این نتیجه را هنوز بررسی نکرده است.`,
+          )}
+        </p>
+        <div className="actions">
+          <Link className="button primary" href="/findings/">
+            {t("Read the early findings", "خواندن یافته‌های ابتدایی")}
+          </Link>
+        </div>
+      </section>
+
+      <section className="stack">
+        <h2>{t("Latest pilot run", "آخرین اجرای آزمایشی")}</h2>
         <div className="scroll">
           <table>
             <thead>

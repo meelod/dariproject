@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Fragment, useState } from "react";
+import { Fragment, useState, type CSSProperties } from "react";
 import { CONDITIONS, doc, runs, tasks, type Condition } from "@/lib/data";
 import { useLang, useNames } from "@/lib/i18n";
 import { Icon, RunPicker, useVerdict, verdictKind } from "@/components/Parts";
@@ -20,12 +20,17 @@ export function Results() {
   return (
     <div className="sections">
       <section className="stack">
-        <h1>{t("Results so far", "نتایج تا حال")}</h1>
+        <h1>{t("Pilot results", "نتایج آزمایشی")}</h1>
         <p className="lede">
           {t(
             "Two test runs of one model. They show that the software works, and that the tasks need to be harder.",
             "دو اجرای آزمایشی از یک مدل. این‌ها نشان می‌دهد که برنامه کار می‌کند و سوال‌ها باید سخت‌تر شود.",
           )}
+        </p>
+        <p>
+          {t("For tests with professionally translated text, see the ", "برای آزمایش‌ها با متن ترجمه‌شدهٔ مسلکی، ")}
+          <Link href="/findings/">{t("early findings", "یافته‌های ابتدایی")}</Link>
+          {t(".", " را ببینید.")}
         </p>
         <RunPicker runs={runs} value={runId} onChange={setRunId} />
         <p className="muted">
@@ -157,7 +162,7 @@ export function Results() {
               <div className="bar-row" key={c} tabIndex={0}>
                 <span>{names.condition(c)}</span>
                 <span className="bar-track">
-                  <span className="bar" style={{ width: `${(size.tokens / widest) * 78}%` }} />
+                  <span className="bar" style={{ "--value": size.tokens / widest } as CSSProperties} />
                   <span className="num">{size.tokens.toFixed(2)}×</span>
                 </span>
                 <span className="tip" role="tooltip">
@@ -196,7 +201,7 @@ export function Results() {
       </section>
 
       <section className="stack">
-        <h2>{t("Not measured yet", "هنوز اندازه نشده")}</h2>
+        <h2>{t("Not measured yet on these tasks", "هنوز با این سوال‌ها اندازه نشده")}</h2>
         <ul>
           <li>{t("Other models. Comparing models needs at least two.", "مدل‌های دیگر. برای مقایسه دست‌کم دو مدل لازم است.")}</li>
           <li>{t("Whether giving the model Dari vocabulary or clearer instructions helps.", "این‌که آیا دادن لغات دری یا دستور واضح‌تر به مدل کمک می‌کند.")}</li>

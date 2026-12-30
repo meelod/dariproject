@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { EnglishOnly } from "@/components/Parts";
 import { doc } from "@/lib/data";
 
@@ -106,10 +107,18 @@ export default function Page() {
         <h2>Limits you should know</h2>
         <ul>
           <li>No Dari speaker has checked the tasks or vocabulary. The Dari may be unnatural or lean towards Iranian Persian.</li>
-          <li>There are 20 tasks. Even 200 would often miss a modest difference between languages.</li>
+          <li>There are 20 pilot tasks. Even 200 would often miss a modest difference between languages.</li>
           <li>People spell Romanized Dari in many ways. Each task here uses one.</li>
           <li>One way of writing Dari cannot stand for every region or speaker.</li>
         </ul>
+      </section>
+
+      <section className="stack" lang="en" dir="ltr">
+        <h2>What we have found so far</h2>
+        <p>
+          Early, unreviewed tests of reading, writing and token use are on the <Link href="/findings/">findings page</Link>. They
+          are exploratory and do not answer the main question above.
+        </p>
       </section>
 
       <section className="stack" lang="en" dir="ltr">

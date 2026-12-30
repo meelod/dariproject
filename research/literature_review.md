@@ -290,7 +290,7 @@ Most languages are too close to rank. Dari sat below English, French and Arabic,
 
 - **Asked for Dari, Qwen wrote Iranian Persian vocabulary; Claude wrote Dari vocabulary.** Both tests agree. Yet the two were close at *reading* Dari, so a reading score alone would have missed this.
 - **Telling Qwen to avoid Iranian vocabulary barely helped.** We tried one instruction and no word list.
-- **This measures vocabulary, not quality.** It does not show whether the Dari is accurate, natural or easy to understand. Many readers know both words. Claude's share is above the professionals', which could mean it overuses markers.
+- **This measures vocabulary, not quality.** It does not show whether the Dari is accurate, natural or easy to understand. Many readers know both words, and some pairs, such as the words for computer and hotel, differ only in spelling. Claude's share is above the professionals', which could mean it overuses markers.
 - **The conditions were not identical.** Qwen translated one sentence at a time; Claude translated all 214 in one session. The sentences were also chosen because the professional translations differ, so these rates do not describe ordinary text.
 - No Dari speaker has checked the outputs or the lexicon.
 

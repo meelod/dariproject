@@ -50,6 +50,7 @@ def main() -> None:
     parser.add_argument("--flores", type=Path, required=True)
     parser.add_argument("--text", nargs="+", required=True, metavar="NAME=FILE")
     parser.add_argument("--show-words", action="store_true")
+    parser.add_argument("--output", type=Path)
     args = parser.parse_args()
 
     texts = {}
@@ -85,11 +86,21 @@ def main() -> None:
 
     texts["professional Dari"] = {i: lines["prs_Arab"][i] for i in scored}
     texts["professional Iranian Persian"] = {i: lines["pes_Arab"][i] for i in scored}
+    record: dict[str, dict[str, int]] = {}
     for name, text in texts.items():
         tokens = [w for i in scored for w in words(text[i])]
         d, p = sum(w in dari for w in tokens), sum(w in iranian for w in tokens)
+        record[name] = {"dari": d, "iranian": p}
         share = f"{d / (d + p):.0%}" if d + p else "none"
         print(f"{name}: {d} Dari, {p} Iranian marker words; Dari share {share}")
+    if args.output:
+        summary = {
+            "sentences": len(scored),
+            "dari_markers": len(dari),
+            "iranian_markers": len(iranian),
+            "texts": record,
+        }
+        args.output.write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

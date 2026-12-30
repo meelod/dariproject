@@ -2,7 +2,7 @@
 
 Two open-source Python projects that ask one question: do people get comparable help from AI systems whatever language they write in?
 
-**Website: [meelodwaheed.com/dariproject](https://meelodwaheed.com/dariproject/)**, including [all results on one page](https://meelodwaheed.com/dariproject/all-results/).
+**Website: [meelodwaheed.com/dariproject](https://meelodwaheed.com/dariproject/)**, including the [early findings](https://meelodwaheed.com/dariproject/findings/) and [all pilot results](https://meelodwaheed.com/dariproject/all-results/).
 
 - **[DariKit](packages/darikit/README.md)** processes Afghan Dari text: normalization, tokenization, and a lexicon that records where each entry came from.
 - **[DariAccess](packages/dariaccess/README.md)** gives a language model the same practical task in English, Afghan Dari, Iranian Persian and Romanized Dari, and compares the outcomes task by task.

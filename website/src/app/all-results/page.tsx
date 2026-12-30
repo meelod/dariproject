@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CONDITIONS, doc, langOf, runs, tasks, type Answer, type Condition } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "All results on one page",
+  title: "All pilot results on one page",
   description: "Every pilot task, answer key, model answer and score from both test runs, as plain text.",
 };
 
@@ -24,10 +25,14 @@ export default function Page() {
   return (
     <div className="sections" lang="en" dir="ltr">
       <section className="stack">
-        <h1>All results on one page</h1>
+        <h1>All pilot results on one page</h1>
         <p className="lede">
           All 20 tasks in four languages, with the answer key and what the model said in both test runs. Written out in
           full so that people and software can read it from top to bottom.
+        </p>
+        <p>
+          This page covers the pilot only. <Link href="/findings/">The early findings</Link> cover the reading, writing and
+          token tests.
         </p>
         <h2>Read this first</h2>
         <ul>

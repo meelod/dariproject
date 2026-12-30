@@ -1,0 +1,10 @@
+{
+ "model": "qwen3.6:35b-a3b",
+ "sentences": 300,
+ "batch": 15,
+ "tokens": {
+  "eng_Latn": 8507,
+  "prs_Arab": 12663,
+  "pes_Arab": 13223
+ }
+}

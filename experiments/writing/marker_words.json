@@ -1,0 +1,27 @@
+{
+ "sentences": 214,
+ "dari_markers": 59,
+ "iranian_markers": 29,
+ "texts": {
+  "claude": {
+   "dari": 46,
+   "iranian": 1
+  },
+  "qwen": {
+   "dari": 5,
+   "iranian": 23
+  },
+  "qwenInstructed": {
+   "dari": 7,
+   "iranian": 22
+  },
+  "professional Dari": {
+   "dari": 91,
+   "iranian": 10
+  },
+  "professional Iranian Persian": {
+   "dari": 9,
+   "iranian": 44
+  }
+ }
+}

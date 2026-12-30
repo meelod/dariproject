@@ -6,8 +6,9 @@ import { REPO } from "@/lib/data";
 import { useLang } from "@/lib/i18n";
 
 const LINKS: [string, string, string][] = [
-  ["/tasks/", "Tasks", "سوال‌ها"],
-  ["/results/", "Results", "نتایج"],
+  ["/findings/", "Findings", "یافته‌ها"],
+  ["/tasks/", "Pilot tasks", "سوال‌های آزمایشی"],
+  ["/results/", "Pilot results", "نتایج آزمایشی"],
   ["/vocabulary/", "Vocabulary", "لغات"],
   ["/research/", "Research", "تحقیق"],
   ["/start/", "Get started", "شروع"],
@@ -45,8 +46,8 @@ export function Header() {
         <div className="wrap">
           <p>
             {t(
-              "Research in progress. No Dari speaker has checked these tasks yet, so the scores are test runs, not findings.",
-              "تحقیق جریان دارد. هیچ دری‌زبان این سوال‌ها را هنوز بررسی نکرده است؛ بنابراین نمره‌ها فقط آزمایشی است، نه یافتهٔ تحقیق.",
+              "Research in progress. No Dari speaker has reviewed this work yet, so treat every result as early and unconfirmed.",
+              "تحقیق جریان دارد. هیچ دری‌زبان این کار را هنوز بررسی نکرده است؛ بنابراین همهٔ نتایج ابتدایی و تأییدنشده است.",
             )}
           </p>
           {lang === "prs" && (
@@ -67,7 +68,7 @@ export function Footer() {
       <div className="wrap">
         <span>Meelod Waheed, 2026</span>
         <a href={REPO}>{t("Code and data on GitHub", "کد و داده‌ها در GitHub")}</a>
-        <Link href="/all-results/">{t("All results on one page", "همهٔ نتایج در یک صفحه")}</Link>
+        <Link href="/all-results/">{t("All pilot results on one page", "همهٔ نتایج آزمایشی در یک صفحه")}</Link>
       </div>
     </footer>
   );

@@ -15,6 +15,9 @@
   --bad: #c42f30;
   --bad-wash: #fdecec;
   --code: #eef2f9;
+  --chart-dari: #2f5fd0;
+  --chart-iranian: #b87a00;
+  --chart-other: #c3ccdb;
   --sans: "IBM Plex Sans", "Noto Naskh Arabic", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
   --naskh: "IBM Plex Sans", "Noto Naskh Arabic", serif;
@@ -36,6 +39,9 @@
     --bad: #f58788;
     --bad-wash: #3a1d26;
     --code: #1a243e;
+    --chart-dari: #5f8af0;
+    --chart-iranian: #c98a12;
+    --chart-other: #46536f;
   }
 }
 * { box-sizing: border-box; }
@@ -139,10 +145,23 @@ tbody th { font-weight: 500; }
 .bars { display: grid; gap: 0.9rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.25rem 1.1rem; }
 .bar-row { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.75rem; align-items: center; position: relative; }
 .bar-track { display: flex; align-items: center; gap: 0.6rem; border-inline-start: 1px solid var(--ink-2); padding-block: 3px; }
-.bar { height: 20px; background: var(--lapis); border-start-end-radius: 4px; border-end-end-radius: 4px; }
+/* --value is 0 to 1; the rest of the track is kept for the number, so bars never get squeezed. */
+.bar { flex: none; width: calc((100% - 4.5rem) * var(--value)); height: 20px; background: var(--lapis); border-start-end-radius: 4px; border-end-end-radius: 4px; }
 .bar-row:hover .bar, .bar-row:focus-visible .bar { opacity: 0.82; }
 .tip { display: none; position: absolute; inset-inline-start: 10.5rem; top: 100%; z-index: 2; background: var(--ink); color: var(--page); border-radius: 6px; padding: 0.5rem 0.75rem; font-size: 0.88rem; }
 .bar-row:hover .tip, .bar-row:focus .tip { display: block; }
+
+.choice { display: grid; grid-template-columns: 15rem 1fr; gap: 0.75rem; align-items: center; position: relative; }
+.split { display: flex; gap: 2px; height: 20px; }
+.part { flex-basis: 0; min-width: 2px; }
+.part:last-child { border-start-end-radius: 4px; border-end-end-radius: 4px; }
+.part.dari, .key.dari::before { background: var(--chart-dari); }
+.part.iranian, .key.iranian::before { background: var(--chart-iranian); }
+.part.other, .key.other::before { background: var(--chart-other); }
+.key { display: inline-flex; align-items: center; gap: 0.45rem; }
+.key::before { content: ""; width: 0.8rem; height: 0.8rem; border-radius: 3px; }
+.choice:hover .tip, .choice:focus .tip { display: block; }
+tr.highlight > * { background: var(--lapis-wash); font-weight: 600; }
 
 .facts { display: grid; gap: 0; border-top: 1px solid var(--line); }
 .facts > div { display: grid; grid-template-columns: 15rem 1fr; gap: 0.25rem 1.5rem; padding-block: 0.9rem; border-bottom: 1px solid var(--line); }
@@ -164,6 +183,7 @@ details summary { cursor: pointer; color: var(--lapis); }
   .quad article + article { border-inline-start: 0; border-top: 1px solid var(--line); }
   .facts > div { grid-template-columns: 1fr; }
   .bar-row { grid-template-columns: 6.8rem 1fr; }
+  .choice { grid-template-columns: 1fr; gap: 0.3rem; }
   .tip { inset-inline-start: 0; }
   .matrix th, .matrix td { font-size: 0.88rem; }
   .matrix tbody th { min-width: 8.5rem; padding-inline: 0.6rem; }

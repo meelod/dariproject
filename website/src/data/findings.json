@@ -1,0 +1,618 @@
+{
+ "readingSingle": [
+  {
+   "model": "Qwen 3.6 35B",
+   "questions": 900,
+   "correct": {
+    "eng_Latn": 855,
+    "prs_Arab": 821,
+    "pes_Arab": 826,
+    "no_passage": 564
+   },
+   "gap": {
+    "difference": 3.8,
+    "low": 2.1,
+    "high": 5.5
+   }
+  },
+  {
+   "model": "Phi-3 Mini",
+   "questions": 900,
+   "correct": {
+    "eng_Latn": 782,
+    "prs_Arab": 469,
+    "pes_Arab": 460,
+    "no_passage": 443
+   },
+   "gap": {
+    "difference": 34.8,
+    "low": 31.6,
+    "high": 38.1
+   }
+  }
+ ],
+ "readingBatch": [
+  {
+   "model": "Claude Opus 5.6",
+   "questions": 450,
+   "correct": {
+    "eng_Latn": 437,
+    "prs_Arab": 432
+   },
+   "gap": {
+    "difference": 1.1,
+    "low": 0.0,
+    "high": 2.3
+   }
+  },
+  {
+   "model": "Qwen 3.6 35B",
+   "questions": 450,
+   "correct": {
+    "eng_Latn": 427,
+    "prs_Arab": 419
+   },
+   "gap": {
+    "difference": 1.8,
+    "low": -0.2,
+    "high": 3.8
+   }
+  }
+ ],
+ "languages": [
+  {
+   "code": "eng_Latn",
+   "correct": 421,
+   "questions": 450,
+   "difference": -4.0,
+   "low": -6.6,
+   "high": -1.4
+  },
+  {
+   "code": "fra_Latn",
+   "correct": 417,
+   "questions": 450,
+   "difference": -3.1,
+   "low": -5.6,
+   "high": -0.7
+  },
+  {
+   "code": "arb_Arab",
+   "correct": 414,
+   "questions": 450,
+   "difference": -2.4,
+   "low": -4.9,
+   "high": -0.2
+  },
+  {
+   "code": "urd_Arab",
+   "correct": 410,
+   "questions": 450,
+   "difference": -1.6,
+   "low": -4.3,
+   "high": 1.1
+  },
+  {
+   "code": "tgk_Cyrl",
+   "correct": 410,
+   "questions": 450,
+   "difference": -1.6,
+   "low": -4.3,
+   "high": 1.1
+  },
+  {
+   "code": "uzn_Latn",
+   "correct": 409,
+   "questions": 450,
+   "difference": -1.3,
+   "low": -4.2,
+   "high": 1.4
+  },
+  {
+   "code": "pes_Arab",
+   "correct": 409,
+   "questions": 450,
+   "difference": -1.3,
+   "low": -3.7,
+   "high": 1.1
+  },
+  {
+   "code": "tur_Latn",
+   "correct": 408,
+   "questions": 450,
+   "difference": -1.1,
+   "low": -3.6,
+   "high": 1.5
+  },
+  {
+   "code": "hin_Deva",
+   "correct": 405,
+   "questions": 450,
+   "difference": -0.4,
+   "low": -3.3,
+   "high": 2.2
+  },
+  {
+   "code": "tuk_Latn",
+   "correct": 405,
+   "questions": 450,
+   "difference": -0.4,
+   "low": -3.1,
+   "high": 2.1
+  },
+  {
+   "code": "swh_Latn",
+   "correct": 404,
+   "questions": 450,
+   "difference": -0.2,
+   "low": -3.0,
+   "high": 2.4
+  },
+  {
+   "code": "prs_Arab",
+   "correct": 403,
+   "questions": 450
+  },
+  {
+   "code": "amh_Ethi",
+   "correct": 400,
+   "questions": 450,
+   "difference": 0.7,
+   "low": -2.0,
+   "high": 3.3
+  },
+  {
+   "code": "ckb_Arab",
+   "correct": 397,
+   "questions": 450,
+   "difference": 1.3,
+   "low": -1.6,
+   "high": 4.3
+  },
+  {
+   "code": "pbt_Arab",
+   "correct": 386,
+   "questions": 450,
+   "difference": 3.8,
+   "low": 0.4,
+   "high": 7.1
+  },
+  {
+   "code": "hau_Latn",
+   "correct": 385,
+   "questions": 450,
+   "difference": 4.0,
+   "low": 0.9,
+   "high": 7.2
+  }
+ ],
+ "writing": {
+  "qwen": {
+   "dari": 4,
+   "iranian": 221,
+   "both": 0,
+   "neither": 14
+  },
+  "qwenInstructed": {
+   "dari": 5,
+   "iranian": 218,
+   "both": 0,
+   "neither": 16
+  },
+  "qwenIranian": {
+   "dari": 2,
+   "iranian": 218,
+   "both": 0,
+   "neither": 19
+  },
+  "claude": {
+   "dari": 227,
+   "iranian": 1,
+   "both": 0,
+   "neither": 11
+  }
+ },
+ "words": [
+  {
+   "dari": "موتر",
+   "iranian": "ماشین",
+   "english": "car",
+   "cases": 19,
+   "qwen": 0,
+   "claude": 18
+  },
+  {
+   "dari": "هوتل",
+   "iranian": "هتل",
+   "english": "hotel",
+   "cases": 16,
+   "qwen": 0,
+   "claude": 16
+  },
+  {
+   "dari": "شفاخانه",
+   "iranian": "بیمارستان",
+   "english": "hospital",
+   "cases": 13,
+   "qwen": 0,
+   "claude": 13
+  },
+  {
+   "dari": "فیصد",
+   "iranian": "درصد",
+   "english": "percent",
+   "cases": 13,
+   "qwen": 0,
+   "claude": 13
+  },
+  {
+   "dari": "معلومات",
+   "iranian": "اطلاعات",
+   "english": "information",
+   "cases": 12,
+   "qwen": 0,
+   "claude": 12
+  },
+  {
+   "dari": "کمپیوتر",
+   "iranian": "کامپیوتر",
+   "english": "computer",
+   "cases": 12,
+   "qwen": 0,
+   "claude": 11
+  },
+  {
+   "dari": "بس",
+   "iranian": "اتوبوس",
+   "english": "bus",
+   "cases": 11,
+   "qwen": 0,
+   "claude": 11
+  },
+  {
+   "dari": "داکتر",
+   "iranian": "دکتر",
+   "english": "doctor",
+   "cases": 10,
+   "qwen": 0,
+   "claude": 10
+  },
+  {
+   "dari": "پوهنتون",
+   "iranian": "دانشگاه",
+   "english": "university",
+   "cases": 10,
+   "qwen": 0,
+   "claude": 10
+  },
+  {
+   "dari": "ویزه",
+   "iranian": "ویزا",
+   "english": "visa",
+   "cases": 9,
+   "qwen": 0,
+   "claude": 9
+  },
+  {
+   "dari": "تکت",
+   "iranian": "بلیت",
+   "english": "ticket",
+   "cases": 8,
+   "qwen": 0,
+   "claude": 8
+  },
+  {
+   "dari": "سرک",
+   "iranian": "خیابان",
+   "english": "road",
+   "cases": 8,
+   "qwen": 0,
+   "claude": 6
+  },
+  {
+   "dari": "انترنت",
+   "iranian": "اینترنت",
+   "english": "internet",
+   "cases": 7,
+   "qwen": 0,
+   "claude": 7
+  },
+  {
+   "dari": "صنف",
+   "iranian": "کلاس",
+   "english": "class",
+   "cases": 7,
+   "qwen": 0,
+   "claude": 6
+  },
+  {
+   "dari": "مکتب",
+   "iranian": "مدرسه",
+   "english": "school",
+   "cases": 7,
+   "qwen": 0,
+   "claude": 6
+  },
+  {
+   "dari": "میدان هوایی",
+   "iranian": "فرودگاه",
+   "english": "airport",
+   "cases": 6,
+   "qwen": 0,
+   "claude": 6
+  },
+  {
+   "dari": "تکسی",
+   "iranian": "تاکسی",
+   "english": "taxi",
+   "cases": 5,
+   "qwen": 0,
+   "claude": 5
+  },
+  {
+   "dari": "حویلی",
+   "iranian": "حیاط",
+   "english": "yard",
+   "cases": 5,
+   "qwen": 0,
+   "claude": 5
+  },
+  {
+   "dari": "طیاره",
+   "iranian": "هواپیما",
+   "english": "airplane",
+   "cases": 5,
+   "qwen": 0,
+   "claude": 5
+  },
+  {
+   "dari": "پاسپورت",
+   "iranian": "گذرنامه",
+   "english": "passport",
+   "cases": 5,
+   "qwen": 4,
+   "claude": 5
+  },
+  {
+   "dari": "کلکین",
+   "iranian": "پنجره",
+   "english": "window",
+   "cases": 5,
+   "qwen": 0,
+   "claude": 5
+  },
+  {
+   "dari": "رستورانت",
+   "iranian": "رستوران",
+   "english": "restaurant",
+   "cases": 4,
+   "qwen": 0,
+   "claude": 4
+  },
+  {
+   "dari": "تداوی",
+   "iranian": "درمان",
+   "english": "medical treatment",
+   "cases": 3,
+   "qwen": 0,
+   "claude": 3
+  },
+  {
+   "dari": "تیلفون",
+   "iranian": "تلفن",
+   "english": "telephone",
+   "cases": 3,
+   "qwen": 0,
+   "claude": 3
+  },
+  {
+   "dari": "موزیم",
+   "iranian": "موزه",
+   "english": "museum",
+   "cases": 3,
+   "qwen": 0,
+   "claude": 3
+  },
+  {
+   "dari": "نفوس",
+   "iranian": "جمعیت",
+   "english": "population",
+   "cases": 3,
+   "qwen": 0,
+   "claude": 2
+  },
+  {
+   "dari": "ولایت",
+   "iranian": "استان",
+   "english": "province",
+   "cases": 3,
+   "qwen": 0,
+   "claude": 3
+  },
+  {
+   "dari": "چوکی",
+   "iranian": "صندلی",
+   "english": "chair",
+   "cases": 3,
+   "qwen": 0,
+   "claude": 3
+  },
+  {
+   "dari": "بایسکل",
+   "iranian": "دوچرخه",
+   "english": "bicycle",
+   "cases": 2,
+   "qwen": 0,
+   "claude": 0
+  },
+  {
+   "dari": "بوت",
+   "iranian": "کفش",
+   "english": "shoe",
+   "cases": 2,
+   "qwen": 0,
+   "claude": 2
+  },
+  {
+   "dari": "تشناب",
+   "iranian": "دستشویی",
+   "english": "bathroom",
+   "cases": 2,
+   "qwen": 0,
+   "claude": 2
+  },
+  {
+   "dari": "فزیک",
+   "iranian": "فیزیک",
+   "english": "physics",
+   "cases": 2,
+   "qwen": 0,
+   "claude": 2
+  },
+  {
+   "dari": "فورمه",
+   "iranian": "فرم",
+   "english": "form (document)",
+   "cases": 2,
+   "qwen": 0,
+   "claude": 2
+  },
+  {
+   "dari": "مبایل",
+   "iranian": "تلفن همراه",
+   "english": "mobile phone",
+   "cases": 2,
+   "qwen": 0,
+   "claude": 0
+  },
+  {
+   "dari": "واکسین",
+   "iranian": "واکسن",
+   "english": "vaccine",
+   "cases": 2,
+   "qwen": 0,
+   "claude": 2
+  },
+  {
+   "dari": "دوا",
+   "iranian": "دارو",
+   "english": "medicine",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "ساینس",
+   "iranian": "علوم",
+   "english": "science",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "شاگرد",
+   "iranian": "دانش‌آموز",
+   "english": "pupil",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "صحت",
+   "iranian": "سلامت",
+   "english": "health",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "فیس",
+   "iranian": "شهریه",
+   "english": "fee",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "محصل",
+   "iranian": "دانشجو",
+   "english": "university student",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "مرچ",
+   "iranian": "فلفل",
+   "english": "pepper",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "پتلون",
+   "iranian": "شلوار",
+   "english": "trousers",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  },
+  {
+   "dari": "کلان",
+   "iranian": "بزرگ",
+   "english": "big",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 0
+  },
+  {
+   "dari": "کمپل",
+   "iranian": "پتو",
+   "english": "blanket",
+   "cases": 1,
+   "qwen": 0,
+   "claude": 1
+  }
+ ],
+ "markers": {
+  "sentences": 214,
+  "dari_markers": 59,
+  "iranian_markers": 29,
+  "texts": {
+   "claude": {
+    "dari": 46,
+    "iranian": 1
+   },
+   "qwen": {
+    "dari": 5,
+    "iranian": 23
+   },
+   "qwenInstructed": {
+    "dari": 7,
+    "iranian": 22
+   },
+   "professional Dari": {
+    "dari": 91,
+    "iranian": 10
+   },
+   "professional Iranian Persian": {
+    "dari": 9,
+    "iranian": 44
+   }
+  }
+ },
+ "tokens": {
+  "model": "qwen3.6:35b-a3b",
+  "sentences": 300,
+  "batch": 15,
+  "tokens": {
+   "eng_Latn": 8507,
+   "prs_Arab": 12663,
+   "pes_Arab": 13223
+  }
+ },
+ "tokensPerCorrect": {
+  "eng_Latn": 172,
+  "prs_Arab": 225
+ }
+}
