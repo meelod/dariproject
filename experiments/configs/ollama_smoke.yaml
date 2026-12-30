@@ -1,5 +1,5 @@
 # Smoke test against a model already installed in Ollama: 20 tasks x 4 conditions.
-# The items are AI-drafted and unvalidated, so this tests the pipeline only.
+# The items are unvalidated drafts, so this tests the pipeline only.
 name: ollama-smoke
 dataset: ../../datasets/benchmark/pilot_v0.1.0.jsonl
 output_dir: ../results

@@ -9,7 +9,7 @@ DariAccess gives a language model the same task in four language conditions and 
 | `pes_Arab` | Iranian Persian |
 | `prs_Latn` | Romanized Afghan Dari |
 
-> **The pilot tasks are AI-drafted and unvalidated.** Results from them test the pipeline. Do not quote them as findings about a language or a model.
+> **The pilot tasks are unvalidated drafts.** Results from them test the pipeline. Do not quote them as findings about a language or a model.
 
 ## Run an experiment
 

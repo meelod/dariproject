@@ -63,7 +63,7 @@ Domain, difficulty, evaluation type, original language of the item, and document
 | Threat | Handling |
 |---|---|
 | Translation changes difficulty | record original language; compare authored-in-Dari with authored-in-English subsets |
-| AI-drafted items may lean Iranian or be unnatural | native validation required before a confirmatory run |
+| drafted items may lean Iranian or be unnatural | native validation required before a confirmatory run |
 | Romanized prompts keep Arabic-script documents | report S1 separately for items with and without a document |
 | Letter-only answers hide generation quality | report by evaluation type; add human-rated open answers |
 | Option position effects | same option order in all four conditions |

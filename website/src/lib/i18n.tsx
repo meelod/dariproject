@@ -8,7 +8,7 @@ export type Lang = "en" | "prs";
 interface LangState {
   lang: Lang;
   setLang: (lang: Lang) => void;
-  /** Pick the string for the current language. Dari strings are AI-drafted. */
+  /** Pick the string for the current language. Dari strings are unreviewed drafts. */
   t: (en: string, prs: string) => string;
 }
 

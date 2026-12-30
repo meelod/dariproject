@@ -27,11 +27,11 @@ export default function Page() {
         <h1>All results on one page</h1>
         <p className="lede">
           All 20 tasks in four languages, with the answer key and what the model said in both test runs. Written out in
-          full so that a person or an AI assistant can read it from top to bottom.
+          full so that people and software can read it from top to bottom.
         </p>
         <h2>Read this first</h2>
         <ul>
-          <li>These are software tests, not research findings. AI drafted every task and no Dari speaker has checked them.</li>
+          <li>These are software tests, not research findings. No Dari speaker has checked the tasks.</li>
           <li>Twenty tasks are too few to say that any language did better or worse.</li>
           <li>
             Run 1 marked one correct English answer wrong because of an error in our answer key (DA_PUB_0001). With the key

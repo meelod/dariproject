@@ -7,7 +7,7 @@ Two open-source Python projects that ask one question: do people get comparable 
 - **[DariKit](packages/darikit/README.md)** processes Afghan Dari text: normalization, tokenization, and a lexicon that records where each entry came from.
 - **[DariAccess](packages/dariaccess/README.md)** gives a language model the same practical task in English, Afghan Dari, Iranian Persian and Romanized Dari, and compares the outcomes task by task.
 
-> **Status: working software, no research results.** The vocabulary and all 20 pilot tasks were drafted by an AI model. No Dari speaker has checked them. Nothing here is evidence about Dari, or about how well any model handles it.
+> **Status: working software, no research results.** The vocabulary and all 20 pilot tasks are drafts that no Dari speaker has checked. Nothing here is evidence about Dari, or about how well any model handles it.
 
 ## Quick start
 
@@ -44,7 +44,7 @@ To use a real local model, see [Run a local model](packages/dariaccess/README.md
 
 | Material | What it is |
 | --- | --- |
-| Lexicon, expressions, pilot tasks | AI-drafted, marked `unverified` |
+| Lexicon, expressions, pilot tasks | Drafts, marked `unverified` |
 | Runs named `mock-*` | Random answers from a fake model |
 | Runs named `ollama-*` | Real model answers to unvalidated tasks: a pipeline test only |
 | Human reviews | None yet |

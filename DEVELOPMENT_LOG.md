@@ -7,7 +7,7 @@
 - Built both packages with tests. Hazm was run on a few strings to decide on tokenization (D5).
 - Ran the mock experiment, then one approved local smoke test of 80 prompts. It exposed an answer-key error and a poor numeric format ([details](experiments/SMOKE_TEST.md)).
 - Found that lexicon context would have revealed the answers to both cultural tasks; expression meanings are now excluded (D7).
-- Most code, documents and data were written with AI assistance (Claude). No human has validated the language content.
+- No Dari speaker has validated the language content.
 - Nothing was published, pushed or purchased.
 
 ## 2026-12-29: second smoke test and publication

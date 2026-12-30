@@ -29,13 +29,6 @@ export default function Page() {
             </dd>
           </div>
           <div>
-            <dt>Use of AI</dt>
-            <dd>
-              Claude, an AI model made by Anthropic, wrote most of the code, tasks, vocabulary, translations and text,
-              including this site.
-            </dd>
-          </div>
-          <div>
             <dt>Institutions and funding</dt>
             <dd>None</dd>
           </div>

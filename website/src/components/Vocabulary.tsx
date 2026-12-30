@@ -29,8 +29,8 @@ export function Vocabulary() {
         <h1>{t("Afghan Dari vocabulary", "لغات دری افغانستان")}</h1>
         <p className="lede">
           {t(
-            "Words that Afghan Dari often says differently from Iranian Persian. AI drafted every entry and none has been checked, so do not use this as a dictionary. Many words are used in both countries.",
-            "کلماتی که در دری افغانستان اغلب با فارسی ایران فرق دارد. همه را هوش مصنوعی نوشته و هیچ‌کدام بررسی نشده است؛ پس از آن مانند قاموس استفاده نکنید. بسیاری از کلمات در هر دو کشور به کار می‌رود.",
+            "Words that Afghan Dari often says differently from Iranian Persian. No Dari speaker has checked these entries, so do not use this as a dictionary. Many words are used in both countries.",
+            "کلماتی که در دری افغانستان اغلب با فارسی ایران فرق دارد. هیچ دری‌زبان این کلمات را بررسی نکرده است؛ پس از آن مانند قاموس استفاده نکنید. بسیاری از کلمات در هر دو کشور به کار می‌رود.",
           )}
         </p>
         <div className="controls">

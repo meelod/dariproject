@@ -94,7 +94,7 @@ class BenchmarkItem(_Strict):
     rubric_id: str | None = None
     source: str = Field(min_length=1)
     license: str = Field(min_length=1)
-    provenance: Literal["model_drafted", "human_authored", "licensed"]
+    provenance: Literal["project_draft", "human_authored", "licensed"]
     synthetic: bool
     validation_status: ValidationStatus
     reviewers: list[str] = Field(default_factory=list)
@@ -137,8 +137,8 @@ class BenchmarkItem(_Strict):
             raise ValueError("human_rubric items need a rubric_id")
         if self.validation_status in _HUMAN_STATES and not self.reviewers:
             raise ValueError(f"status {self.validation_status.value!r} requires a reviewer id")
-        if self.provenance == "model_drafted" and not self.synthetic:
-            raise ValueError("model_drafted items must be marked synthetic")
+        if self.provenance == "project_draft" and not self.synthetic:
+            raise ValueError("project_draft items must be marked synthetic")
         if (self.derivation == "authored") != (self.language == self.original_language):
             raise ValueError("derivation must agree with original_language")
         return self

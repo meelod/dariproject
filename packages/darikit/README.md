@@ -2,7 +2,7 @@
 
 A small Python library for Afghan Dari text: normalization and tokenization that keep track of source offsets, plus a lexicon that records where each entry came from.
 
-> **No Dari speaker has checked the language data yet.** All 100 lexicon entries and 12 expressions were drafted by an AI model and are marked `unverified`. Use them to build and test software, not as a reference for Dari.
+> **No Dari speaker has checked the language data yet.** All 100 lexicon entries and 12 expressions are drafts, marked `unverified`. Use them to build and test software, not as a reference for Dari.
 
 ## Install
 

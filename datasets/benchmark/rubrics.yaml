@@ -1,5 +1,5 @@
 # Ordinal rubrics for human raters. Dimensions are reported separately, never summed.
-# Status: drafted by an AI assistant; not yet piloted with raters.
+# Status: draft; not yet piloted with raters.
 scale:
   1: Unusable or wrong
   2: Major problems

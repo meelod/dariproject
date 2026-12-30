@@ -273,7 +273,7 @@ def test_cli_review_round_trip(tmp_path):
     page = tmp_path / "r1.html"
     args = ("--reviewer", "r1", "--condition", "prs_Arab", "-o", page)
     assert "Wrote 20 items" in invoke("review-export", PILOT, *args)
-    assert "drafted by an AI system" in page.read_text(encoding="utf-8")
+    assert "unverified drafts" in page.read_text(encoding="utf-8")
 
     item = next(i for i in load_items(PILOT) if i.condition is Condition.DARI)
     files = []

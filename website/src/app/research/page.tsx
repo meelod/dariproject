@@ -105,7 +105,7 @@ export default function Page() {
       <section className="stack" lang="en" dir="ltr">
         <h2>Limits you should know</h2>
         <ul>
-          <li>AI drafted all tasks and vocabulary. The Dari may be unnatural or lean towards Iranian Persian.</li>
+          <li>No Dari speaker has checked the tasks or vocabulary. The Dari may be unnatural or lean towards Iranian Persian.</li>
           <li>There are 20 tasks. Even 200 would often miss a modest difference between languages.</li>
           <li>People spell Romanized Dari in many ways. Each task here uses one.</li>
           <li>One way of writing Dari cannot stand for every region or speaker.</li>

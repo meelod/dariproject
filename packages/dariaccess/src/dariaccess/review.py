@@ -300,7 +300,7 @@ def export_packet(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DariAccess review packet</title><style>{_STYLE}</style></head><body>
 <h1>DariAccess review packet</h1>
-<div class="notice"><p><strong>These items were drafted by an AI system and are unverified.</strong>
+<div class="notice"><p><strong>These items are unverified drafts.</strong>
 They may contain wrong, unnatural or culturally inaccurate language. Please judge them critically.</p></div>
 <p>There are {len(ordered)} items, in random order. You can stop at any time and skip any item.
 Regional differences within Afghan Dari are valid: use the comment box to say where a usage is common.</p>

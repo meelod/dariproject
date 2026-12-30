@@ -7,7 +7,7 @@
 
 ## Pilot design
 - [ ] Write harder tasks: a 35B local model scored 17 to 18 of 18 in every condition, which leaves no room to see a difference
-- [ ] Collect natural Romanized Dari typed by several people, instead of one AI-chosen spelling
+- [ ] Collect natural Romanized Dari typed by several people, instead of one chosen spelling
 - [ ] The lexicon experiment changes nothing on tasks where no term matches (8 of 20 in `prs_Arab`). Choose vocabulary-bearing tasks, or report matched tasks separately
 - [ ] Vocabulary notes can still hint at an answer; check this whenever a vocabulary question is added
 - [ ] Pilot the rubrics with raters

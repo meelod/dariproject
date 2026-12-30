@@ -22,7 +22,7 @@ def make(n: int, language: str = "prs", **extra: Any) -> BenchmarkItem:
         "derivation": "authored" if language == "eng" else "translated", "language": language,
         "script": "Latn" if language == "eng" else "Arab", "prompt": f"پرسش {n}",
         "reference_answer": "x", "evaluation_type": "exact_match", "source": "test fixture",
-        "license": "Apache-2.0", "provenance": "model_drafted", "synthetic": True,
+        "license": "Apache-2.0", "provenance": "project_draft", "synthetic": True,
         "validation_status": "unverified", "split": "pilot",
     }  # fmt: skip
     return BenchmarkItem(**(fields | extra))
@@ -60,7 +60,7 @@ def test_packet_is_self_contained_escaped_and_directional(tmp_path: Path) -> Non
     assert "http://" not in text and "https://" not in text
     directions = {a["lang"]: a["dir"] for _, a in page.tags if a.get("class") == "text"}
     assert directions == {"prs-Arab": "rtl", "eng-Latn": "ltr"}
-    assert "drafted by an AI system and are unverified" in text
+    assert "These items are unverified drafts" in text
     assert "Original question" in text and tags.count("details") == 1
     # Every labelled control exists.
     ids = {a["id"] for _, a in page.tags if "id" in a}

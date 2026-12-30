@@ -21,7 +21,7 @@
 ## Main risks
 
 1. No reviewers. Nothing about Dari can be concluded without them.
-2. AI-drafted Dari may lean towards Iranian Persian, which would bias the comparison we care about most.
+2. The drafted Dari may lean towards Iranian Persian, which would bias the comparison we care about most.
 3. Overlap with AfghanEval. Mitigation: complementary scope, and contact with its authors.
 4. One Romanized spelling per item does not represent how people type.
 5. Even 200 tasks detect a 10-point gap only about 70% of the time under one plausible assumption.

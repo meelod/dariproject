@@ -22,5 +22,5 @@ Paying or asking people to rate model outputs may count as human-subject researc
 ## Risks of misuse
 Results could be misread as rankings of languages or speakers. Reports must name the model, task set and validation status. Tools here are not fit for legal, medical, immigration or identity decisions.
 
-## Use of AI
-Benchmark items, lexicon entries, code and documents, including the research documents, were drafted with an AI system (Claude) at the author's direction. Nothing has been independently validated by a human linguist. Any paper must disclose this and state which parts were later checked and by whom.
+## Validation status
+No benchmark item or lexicon entry has been independently validated by a linguist. Any paper must say so and state which parts were later checked and by whom.

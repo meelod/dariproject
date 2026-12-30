@@ -10,7 +10,7 @@ BASE = {
     "english_glosses": ["car"],
     "part_of_speech": "noun",
     "domain": "transport",
-    "sources": [{"type": "model_drafted", "detail": "test"}],
+    "sources": [{"type": "project_draft", "detail": "test"}],
     "license": "CC-BY-4.0",
 }
 
@@ -27,7 +27,7 @@ def test_shipped_data_makes_no_unsupported_claims():
     for item in (*lexicon.entries, *lexicon.expressions):
         assert item.validation_status == "unverified"
         assert not item.reviewers and item.last_reviewed is None
-        assert {s.type for s in item.sources} == {"model_drafted"}
+        assert {s.type for s in item.sources} == {"project_draft"}
     assert not any(e.examples or e.regional_notes for e in lexicon.entries)
 
 

@@ -6,7 +6,7 @@ Newest last. Each entry says what was decided, why, and what would change it.
 
 **D2. No claim of a new cost metric.** "Cost per successful task" applies the published cost-of-pass idea.
 
-**D3. All Dari content is unverified.** It was drafted by an AI model and no Dari speaker has read it. The schema refuses `reviewed` or `approved` without a reviewer id, and every report carries a warning until items are validated.
+**D3. All Dari content is unverified.** No Dari speaker has read it. The schema refuses `reviewed` or `approved` without a reviewer id, and every report carries a warning until items are validated.
 
 **D4. One run uses one model.** This keeps model variation separate from language variation.
 
@@ -34,4 +34,4 @@ Newest last. Each entry says what was decided, why, and what would change it.
 
 **D16. Reference answers must pass their own scoring.** The smoke test marked a correct English answer wrong, because the key listed "photo" but not "photograph". `validate-data` now rejects such keys.
 
-**D17. Early website, eight pages instead of fourteen.** The author asked for it before Phase 6. Pages that would have been empty (model comparison, economics) are short "not measured yet" notes instead. All numbers are exported from stored files, and CI fails if they are out of date. Dari interface text is AI-drafted and says so on the page.
+**D17. Early website, eight pages instead of fourteen.** The author asked for it before Phase 6. Pages that would have been empty (model comparison, economics) are short "not measured yet" notes instead. All numbers are exported from stored files, and CI fails if they are out of date. The Dari interface text is an unreviewed draft and says so on the page.

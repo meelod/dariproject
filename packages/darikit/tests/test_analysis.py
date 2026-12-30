@@ -16,7 +16,7 @@ def entry(number, lemma, gloss, equivalents=(), **extra):
     return LexiconEntry(
         id=f"prs_{number:06d}", lemma=lemma, english_glosses=(gloss,),
         iranian_persian_equivalents=tuple(equivalents), part_of_speech="noun", domain="general",
-        sources=({"type": "model_drafted", "detail": "test"},), license="CC-BY-4.0", **extra,
+        sources=({"type": "project_draft", "detail": "test"},), license="CC-BY-4.0", **extra,
     )  # fmt: skip
 
 

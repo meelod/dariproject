@@ -29,7 +29,7 @@ def write(path: Path, items) -> Path:
         ({"evaluation_type": "required_facts"}, "at least one required fact"),
         ({"evaluation_type": "human_rubric"}, "rubric_id"),
         ({"validation_status": "approved"}, "requires a reviewer"),
-        ({"provenance": "model_drafted"}, "marked synthetic"),
+        ({"provenance": "project_draft"}, "marked synthetic"),
         ({"derivation": "translated"}, "derivation must agree"),
         ({"language": "eng", "script": "Arab"}, "unsupported condition"),
         ({"surprise": 1}, "Extra inputs"),

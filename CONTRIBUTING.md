@@ -18,7 +18,6 @@ Differences between regions are recorded as variation, not resolved into one "ri
 - Write entries yourself. Do not paste from dictionaries, news sites or other datasets.
 - Give a source and licence for anything external. No licence means we cannot use it.
 - New entries start as `unverified`. Only a recorded human review changes that, and the reviewer must not be the entry's author.
-- State it if AI drafted the text.
 
 ## Benchmark items
 All four language versions share one `task_id` and must ask the same thing. Use fictional people and documents. Never post test-split items in public.

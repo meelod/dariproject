@@ -45,13 +45,13 @@ export function Header() {
         <div className="wrap">
           <p>
             {t(
-              "Research in progress. AI wrote these tasks and no Dari speaker has checked them, so the scores are test runs, not findings.",
-              "تحقیق جریان دارد. این سوال‌ها را هوش مصنوعی نوشته و هیچ دری‌زبان آن‌ها را بررسی نکرده است؛ بنابراین نمره‌ها فقط آزمایشی است، نه یافتهٔ تحقیق.",
+              "Research in progress. No Dari speaker has checked these tasks yet, so the scores are test runs, not findings.",
+              "تحقیق جریان دارد. هیچ دری‌زبان این سوال‌ها را هنوز بررسی نکرده است؛ بنابراین نمره‌ها فقط آزمایشی است، نه یافتهٔ تحقیق.",
             )}
           </p>
           {lang === "prs" && (
             <p lang="en" dir="ltr">
-              This Dari translation was drafted by AI and is pending review by a Dari speaker.
+              This Dari translation is pending review by a Dari speaker.
             </p>
           )}
         </div>

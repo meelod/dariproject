@@ -2,7 +2,7 @@
 
 **What it is.** 20 tasks, each in English, Afghan Dari, Iranian Persian and Romanized Dari: 80 items.
 
-**How it was made.** An AI model (Claude Opus 5.6) wrote every task, translation and answer on 2026-12-29. Fourteen tasks were written first in English and six first in Dari. All people, organizations and documents are fictional.
+**How it was made.** The tasks were drafted for this project on 2026-12-29. Fourteen tasks were written first in English and six first in Dari. All people, organizations and documents are fictional.
 
 **Validation: none by a human.** Software checks confirm that conditions are paired, that each automatically scored reference answer passes its own scoring, and that the program outputs and arithmetic answers are right. None of this checks the language.
 

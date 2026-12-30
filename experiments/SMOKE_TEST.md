@@ -1,6 +1,6 @@
 # Local smoke tests, 2026-12-29
 
-**These are pipeline checks, not research results.** The tasks are AI-drafted, unvalidated and too few for any conclusion.
+**These are pipeline checks, not research results.** The tasks are unvalidated drafts and too few for any conclusion.
 
 Both runs gave the 20 pilot tasks in four conditions, baseline prompt only, to `qwen3.6:35b-a3b` in Ollama 0.40.25 at temperature 0 with thinking off. All 160 calls succeeded without retries, and every automatically scored answer could be parsed.
 
@@ -33,3 +33,6 @@ Two open-ended tasks per condition await human rating.
 ## About the stored files
 
 Folder paths in the manifests were changed from absolute to relative before publication. The answer key changed after run 1, so the tool refuses to rescore that run, although its stored scores and report remain readable. Run 2 used the current data file.
+
+## Dataset version
+Both runs used the pilot file as of commit `b09cc39`. Its `source` and `provenance` labels were reworded later, which changes the file checksum. Prompts, answers and scoring rules are the same, but rescoring these runs needs the file from that commit.

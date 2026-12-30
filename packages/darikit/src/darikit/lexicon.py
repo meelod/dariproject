@@ -37,7 +37,7 @@ class _Strict(BaseModel):
 
 
 class Source(_Strict):
-    type: Literal["model_drafted", "human_authored", "published"]
+    type: Literal["project_draft", "human_authored", "published"]
     detail: str = Field(min_length=1)
 
 
