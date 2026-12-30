@@ -1,0 +1,158 @@
+{
+ "model": "qwen3.6:35b-a3b",
+ "asked_for": "Iranian Persian (Farsi)",
+ "total": {
+  "iranian": 218,
+  "neither": 19,
+  "dari": 2
+ },
+ "by_word": {
+  "پوهنتون": {
+   "iranian": 10
+  },
+  "مکتب": {
+   "neither": 2,
+   "iranian": 5
+  },
+  "صنف": {
+   "iranian": 7
+  },
+  "شاگرد": {
+   "iranian": 1
+  },
+  "محصل": {
+   "iranian": 1
+  },
+  "فیس": {
+   "iranian": 1
+  },
+  "فیصد": {
+   "iranian": 12,
+   "neither": 1
+  },
+  "ساینس": {
+   "iranian": 1
+  },
+  "فزیک": {
+   "iranian": 2
+  },
+  "ولایت": {
+   "iranian": 3
+  },
+  "نفوس": {
+   "neither": 2,
+   "iranian": 1
+  },
+  "ویزه": {
+   "iranian": 9
+  },
+  "پاسپورت": {
+   "iranian": 3,
+   "dari": 2
+  },
+  "فورمه": {
+   "iranian": 2
+  },
+  "معلومات": {
+   "iranian": 11,
+   "neither": 1
+  },
+  "شفاخانه": {
+   "iranian": 13
+  },
+  "داکتر": {
+   "iranian": 10
+  },
+  "دوا": {
+   "iranian": 1
+  },
+  "تداوی": {
+   "iranian": 3
+  },
+  "واکسین": {
+   "iranian": 2
+  },
+  "صحت": {
+   "iranian": 1
+  },
+  "کمپیوتر": {
+   "neither": 3,
+   "iranian": 9
+  },
+  "انترنت": {
+   "iranian": 7
+  },
+  "مبایل": {
+   "iranian": 2
+  },
+  "تیلفون": {
+   "iranian": 3
+  },
+  "موتر": {
+   "iranian": 19
+  },
+  "طیاره": {
+   "iranian": 5
+  },
+  "میدان هوایی": {
+   "iranian": 6
+  },
+  "بایسکل": {
+   "neither": 2
+  },
+  "بس": {
+   "iranian": 11
+  },
+  "تکسی": {
+   "iranian": 5
+  },
+  "تکت": {
+   "neither": 1,
+   "iranian": 7
+  },
+  "سرک": {
+   "iranian": 6,
+   "neither": 2
+  },
+  "موزیم": {
+   "iranian": 2,
+   "neither": 1
+  },
+  "هوتل": {
+   "iranian": 16
+  },
+  "رستورانت": {
+   "iranian": 4
+  },
+  "حویلی": {
+   "iranian": 5
+  },
+  "چوکی": {
+   "iranian": 2,
+   "neither": 1
+  },
+  "کلکین": {
+   "iranian": 4,
+   "neither": 1
+  },
+  "کمپل": {
+   "iranian": 1
+  },
+  "تشناب": {
+   "neither": 1,
+   "iranian": 1
+  },
+  "مرچ": {
+   "iranian": 1
+  },
+  "بوت": {
+   "iranian": 2
+  },
+  "پتلون": {
+   "iranian": 1
+  },
+  "کلان": {
+   "neither": 1
+  }
+ }
+}

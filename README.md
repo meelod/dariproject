@@ -7,7 +7,15 @@ Two open-source Python projects that ask one question: do people get comparable 
 - **[DariKit](packages/darikit/README.md)** processes Afghan Dari text: normalization, tokenization, and a lexicon that records where each entry came from.
 - **[DariAccess](packages/dariaccess/README.md)** gives a language model the same practical task in English, Afghan Dari, Iranian Persian and Romanized Dari, and compares the outcomes task by task.
 
-> **Status: working software, no research results.** The vocabulary and all 20 pilot tasks are drafts that no Dari speaker has checked. Nothing here is evidence about Dari, or about how well any model handles it.
+> **Status: working software and small exploratory tests.** The vocabulary and all 20 pilot tasks are drafts that no Dari speaker has checked, so pilot scores are not evidence about Dari or about any model.
+
+**Early results.** Separate tests use professionally translated text instead of our drafts. They are exploratory, cover three models and have not been reviewed by a Dari speaker.
+
+- **Reading:** the gap between English and Dari ranged from about 1 to 35 points, depending on the model and set-up.
+- **Writing:** asked for Afghan Dari, Qwen 3.6 35B chose the Iranian Persian word in 221 of 239 cases. Claude Opus 5.6 chose the Dari word in 227.
+- **Length:** the same sentences took 1.49 times as many tokens in Dari as in English with Qwen's tokenizer.
+
+Methods, tables and limits are in [section 10 of the literature review](research/literature_review.md).
 
 ## Quick start
 

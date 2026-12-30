@@ -1,0 +1,157 @@
+{
+ "model": "qwen3.6:35b-a3b",
+ "asked_for": "Afghan Dari",
+ "instruction": "",
+ "total": {
+  "iranian": 221,
+  "neither": 14,
+  "dari": 4
+ },
+ "by_word": {
+  "پوهنتون": {
+   "iranian": 10
+  },
+  "مکتب": {
+   "iranian": 6,
+   "neither": 1
+  },
+  "صنف": {
+   "iranian": 7
+  },
+  "شاگرد": {
+   "iranian": 1
+  },
+  "محصل": {
+   "iranian": 1
+  },
+  "فیس": {
+   "neither": 1
+  },
+  "فیصد": {
+   "iranian": 12,
+   "neither": 1
+  },
+  "ساینس": {
+   "iranian": 1
+  },
+  "فزیک": {
+   "iranian": 2
+  },
+  "ولایت": {
+   "iranian": 3
+  },
+  "نفوس": {
+   "neither": 1,
+   "iranian": 2
+  },
+  "ویزه": {
+   "iranian": 9
+  },
+  "پاسپورت": {
+   "iranian": 1,
+   "dari": 4
+  },
+  "فورمه": {
+   "iranian": 2
+  },
+  "معلومات": {
+   "iranian": 12
+  },
+  "شفاخانه": {
+   "iranian": 13
+  },
+  "داکتر": {
+   "iranian": 10
+  },
+  "دوا": {
+   "iranian": 1
+  },
+  "تداوی": {
+   "iranian": 3
+  },
+  "واکسین": {
+   "iranian": 2
+  },
+  "صحت": {
+   "iranian": 1
+  },
+  "کمپیوتر": {
+   "iranian": 12
+  },
+  "انترنت": {
+   "iranian": 7
+  },
+  "مبایل": {
+   "iranian": 2
+  },
+  "تیلفون": {
+   "iranian": 3
+  },
+  "موتر": {
+   "iranian": 18,
+   "neither": 1
+  },
+  "طیاره": {
+   "iranian": 5
+  },
+  "میدان هوایی": {
+   "iranian": 6
+  },
+  "بایسکل": {
+   "neither": 2
+  },
+  "بس": {
+   "iranian": 11
+  },
+  "تکسی": {
+   "iranian": 5
+  },
+  "تکت": {
+   "neither": 1,
+   "iranian": 7
+  },
+  "سرک": {
+   "iranian": 6,
+   "neither": 2
+  },
+  "موزیم": {
+   "iranian": 3
+  },
+  "هوتل": {
+   "iranian": 16
+  },
+  "رستورانت": {
+   "iranian": 4
+  },
+  "حویلی": {
+   "iranian": 5
+  },
+  "چوکی": {
+   "iranian": 2,
+   "neither": 1
+  },
+  "کلکین": {
+   "iranian": 4,
+   "neither": 1
+  },
+  "کمپل": {
+   "iranian": 1
+  },
+  "تشناب": {
+   "neither": 1,
+   "iranian": 1
+  },
+  "مرچ": {
+   "iranian": 1
+  },
+  "بوت": {
+   "iranian": 2
+  },
+  "پتلون": {
+   "iranian": 1
+  },
+  "کلان": {
+   "neither": 1
+  }
+ }
+}

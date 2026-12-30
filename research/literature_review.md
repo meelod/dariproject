@@ -10,7 +10,8 @@ Date of review: 2026-12-29. Bracketed `@` keys refer to [related_work.bib](relat
 2. **A large Dari deficit cannot be assumed.** In AAII's blind baseline, Llama 3.1 8B was rated correct on 90% of its sampled Dari answers and Qwen3-8B on 80%, with mean Afghan-dialect ratings of 4.47 and 4.17 out of 5. That is 30 answers per language per model, and there was no paired English arm for those questions. In the same baseline, English→Dari translation was much weaker than Dari→English.
 3. **Evidence elsewhere points to a script effect.** Studies of Indian languages, Urdu and Sinhala report worse results on romanized input (§5). We did not find a public Romanized Dari benchmark; a commercial firm says it offers one as a service [@ariana-nexus-llm-eval].
 4. **Cost per correct answer is an established measure**, formalised as *cost-of-pass* [@erol2026costofpasseconomicframeworkevaluating]. Our "cost per successful task" is an application of it, not a new metric.
-5. **Recommended narrower contribution:** paired measurement of the *same* practical, document-grounded task across `eng_Latn`, `prs_Arab`, `pes_Arab` and `prs_Latn`, reported with cost per successful task and the gain from low-cost interventions.
+5. **We ran small tests of our own** (§10), all exploratory. The reading gap between English and Dari ran from about 1 to 35 points depending on the model and set-up. Asked to write Afghan Dari, one model used Iranian Persian vocabulary almost throughout and another did not.
+6. **Recommended narrower contribution:** paired measurement of the *same* practical, document-grounded task across `eng_Latn`, `prs_Arab`, `pes_Arab` and `prs_Latn`, reported with cost per successful task and the gain from low-cost interventions.
 
 ## 2. Dari-specific evaluation and data
 
@@ -140,7 +141,160 @@ Strong judges agreed with human preferences over 80% of the time on MT-Bench and
 - The Digital Public Goods Standard sets nine indicators, including open licensing, clear ownership, documentation and privacy [@dpg-standard]. It is a sensible checklist for a DariKit data release.
 - One web search found programme and funding pages but **no study comparing the cost-effectiveness of funding open low-resource datasets with buying commercial access**. One search is weak evidence of absence; Phase 5 needs a proper economics search.
 
-## 10. Position
+## 10. Ways to look for a language gap, and what is known for Dari
+
+Added 2026-12-29. Web searches with limited recall. We read abstracts and selected tables, not full papers. "None found" describes our search, not the literature.
+
+| Kind of gap | Found elsewhere | Dari |
+|---|---|---|
+| Token cost | Up to 15× between languages [@NEURIPS2023_74bb24dc] | **Measured here:** 1.49× English (§10.1) |
+| Reading a document | Accuracy varies across 122 language varieties [@bandarkar-etal-2024-belebele] | **Measured here** (§10.2); the benchmark itself has no Dari |
+| Writing against reading | Not compared here | **Measured here** (§10.3). Gemini 2.5 Flash: chrF 42.7 into Dari and 65.1 out of it, 10 sentences each way [@lian2025lingbenchlinguisticallyinformedbenchmarkreasoning]. AfghanEval reports the same direction (§1) |
+| Drift to a standard variety | Models tested in 15 languages, not including Persian, do not always answer in the language asked for [@marchisio2025understandingmitigatinglanguageconfusion] | Drift towards Tehrani Persian reported qualitatively [@arnob-mahi-2026-one]; **measured here**, and it differs sharply between two models (§10.3) |
+| Understanding against reasoning | Failure to understand the input explained most of the gap; translating about 20% of inputs raised average accuracy from 81.1 to 88.0 with Qwen3-4B [@kang2026multilingualreasoninggapsemerge] | None found |
+| Same answer in every language | Larger models know more but are not more consistent [@qi-etal-2023-cross] | None found |
+| Following instructions | 25–35 points between high- and low-resource languages, over 30 languages [@zeng2025marcobenchmifmultilingualinstructionfollowingcapability]; more errors in non-Latin scripts [@he2024multiifbenchmarkingllmsmultiturn] | None found |
+| Cultural knowledge | Average model score 79% for the US in English, 51% for Iran in Persian, 12% for Ethiopia in Amharic [@myung2025blendbenchmarkllmseveryday] | Afghanistan is not in that benchmark. AfghanEval plans cultural items |
+| Knowing when it is unsure | Instruction tuning made confidence less reliable, most of all in lower-resource languages [@gupta-mitkov-2026-overconfidence; @huang2026investigatingmultilingualcalibrationeffects] | None found |
+| Made-up answers | Rate per word showed no link to how much of a language is online, across 30 languages [@islam2026llmshallucinatelanguagesrealistic] | None found |
+| Usefulness of real help | Asylum scenarios: 3.86 of 5 in English, 2.92 averaged over Arabic, Farsi, Pashto and Kurdish [@pakzad-2026-salt] | Dari was not included |
+| Safety | Harmful requests passed GPT-4's filter 79% of the time with low-resource languages combined, under 1% in English [@yong2024lowresourcelanguagesjailbreakgpt4]. Transliteration is a separate weakness [@ifebi2026minionesecomprehensivebenchmarkmechanistic] | None found |
+| Harmful-content detection | Zero-shot offensive-language F1 68–82 in Persian and 57–72 in Pashto [@bokaei-etal-2026-benchmarking] | One Dari misinformation dataset: 9,224 videos, best accuracy 76.6% with a fine-tuned encoder [@baktash2026darimisharmawaremodelingdari]. A 2022 report argues moderation errors are more likely in Dari and Pashto, without measuring them [@khan-2022-dari-pashto] |
+| Speech recognition | Zero-shot Whisper word error rate of 90–297% on Pashto [@rahman2026benchmarkingmultilingualspeechmodels] | No published Dari benchmark found. Omnilingual ASR lists Persian; we found no separate Dari entry in its text [@omnilingualasrteam2025omnilingualasropensourcemultilingual] |
+| Search and citation | Retrieval prefers high-resource languages and the language of the question [@park2025investigatinglanguagepreferencemultilingual] | None found |
+| Political framing | Prompt language explained about five times more variation than choice of model, over 16 languages [@amayuelas2026clashlanguagespoliticalneutrality] | None found |
+| Text to learn from | HPLT 2.0 has 2.86 trillion English words and 88.6 billion Iranian Persian words [@hplt2-cleaned] | 1.84 billion words: about 1 for every 48 Iranian Persian words. Automatic language labels may put some Dari under Persian |
+
+**Evidence against assuming a gap.** One study found a gap in multilingual maths, then showed that it mostly disappeared after correcting translation errors and answer extraction [@peter2026mindgapnottranslation]. GPT-4.1 scored 83.1% in Persian and 80.7% in English on Iranian medical exams [@kalahroodi2026persianmedqaevaluatinglargelanguage]. Some small models translated Dari better than Iranian Persian, which the authors attribute to easier test sentences [@arnob-mahi-2026-one].
+
+### Studies of other languages that suggest what to expect
+
+| Study | Languages | Finding | What it suggests for Dari |
+|---|---|---|---|
+| TALIM [@rashidov-etal-2026-talim] | Tajik, a close relative of Dari written in Cyrillic | 9,136 native exam questions. Translating to English helped open models by 1.4 to 14.3 points; converting to Persian script changed scores by about 1 point | The bottleneck may be understanding, not script |
+| Left Behind [@beibitkhan2026leftbehindcrosslingualtransfer] | Kazakh, Mongolian | 13.8 to 16.7 points below English, while the text stayed fluent; 50 questions | Fluent Dari is no sign of a correct answer |
+| TUMLU [@isbarov2025tumluunifiednativelanguage] | Nine Turkic languages, including Uzbek | Native school questions, with results compared across alphabets | A model for native Dari exam questions |
+| IrokoBench [@adelani2025irokobenchnewbenchmarkafrican] | 17 African languages | Large gap to English and French; translating to English first helped larger English-centred models | Test translate-first (§10.2) |
+| AfroBench [@ojo2025afrobenchgoodlargelanguage] | 64 African languages | Gaps on most tasks, varying with how much text a language has | Compare with the web-text row above |
+| AL-QASIDA [@robinson2025alqasidaanalyzingllmquality] | Eight Arabic dialects | Models understand dialects better than they produce them, and answer in Modern Standard Arabic instead | Dari may be pulled towards Iranian Persian in the same way (§10.3) |
+| IndicGenBench [@singh2024indicgenbenchmultilingualbenchmarkevaluate], MILU [@verma2025milumultitaskindiclanguage] | 29 and 11 Indian languages | Every language behind English when writing; weakest on local law, arts and culture | Test Afghan-specific knowledge separately |
+| Comprehension in 12 languages [@moskvina2026multilinguallargelanguagemodels] | 12 languages | English was not the best language: several Romance languages beat it | English is a comparison point, not a ceiling |
+
+### 10.1 Token cost, measured
+300 professionally translated FLORES-200 devtest sentences, in batches of 15, counted by `qwen3.6:35b-a3b`. Dari used 12,663 tokens against 8,507 in English, **1.49×** (batches 1.36 to 1.65). Iranian Persian used 1.55×. The pilot's own prompts gave 1.39× and 1.38×, so the gap is not a product of the pilot's wording. One tokenizer only. Script: `scripts/token_check.py`.
+
+**Tokens per correct answer.** On 450 reading questions in batches of 30 (§10.2), the same model used 225 tokens per correct answer with Dari passages and 172 with English ones, 31% more. Questions, options and instructions were in English both times, so a fully Dari task could differ. These are tokens, not prices.
+
+### 10.2 Reading Dari, measured
+Belebele has no Dari version, but its passages are FLORES-200 sentences, which have professional Dari translations. We rebuilt all 488 passages in Dari. As a check, the same method reproduced the official Iranian Persian passage for all 900 questions. Questions and options stay in English, so only the passage language changes. Scripts: `scripts/reading_check.py`, `scripts/reading_stats.py`. Answers: `experiments/reading/`.
+
+**Qwen 3.6 35B, 900 questions, one at a time**
+
+| Passage | Correct |
+|---|---|
+| English | 95.0% |
+| Iranian Persian | 91.8% |
+| Afghan Dari | 91.2% |
+| No passage | 62.7% |
+
+| Comparison | Difference in points (95% interval) | Exact McNemar p |
+|---|---|---|
+| English minus Dari | 3.8 (2.1 to 5.5) | 0.00002 |
+| English minus Iranian Persian | 3.2 (1.7 to 4.8) | 0.00006 |
+| Iranian Persian minus Dari | 0.6 (−1.0 to 2.2) | 0.58 |
+
+- **The gap is between English and Persian, not specific to Dari**, as far as this test can tell.
+- **Translating first did not clearly help.** On a random 450 questions, having the model translate the Dari passage into English moved it from 402 to 406 correct (21 fixed, 17 broken, p = 0.63).
+- **Most of the gap is the model, not the translation.** Qwen got 49 questions right in English and wrong in Dari. A separate model, Claude Opus 5.6, answered 47 of the 49 correctly from the Dari passage alone.
+- **But the Dari translation has errors.** In at least five of the 49 the fact needed is missing or wrong: "trespassing rather than vandalism" became being investigated for vandalism, a funding crunch was dropped, and "smoothies" became something soothing. A model found these and no Dari speaker has confirmed them. Leaving those five out, the gap would be 3.2 points.
+
+**A smaller, older model: Phi-3 Mini, the same 900 questions and prompt**
+
+| Passage | Phi-3 Mini | Qwen 3.6 35B |
+|---|---|---|
+| English | 86.9% | 95.0% |
+| Afghan Dari | 52.1% | 91.2% |
+| Iranian Persian | 51.1% | 91.8% |
+| No passage | 49.2% | 62.7% |
+
+Phi-3's gap between English and Dari was 34.8 points (31.6 to 38.1), 31.0 points wider than Qwen's (27.3 to 34.7). With a Dari passage it did little better than with no passage at all (469 against 443 correct, p = 0.10). So the size of the reading gap depends on the model. These two differ in size, age and training, so this does not show which of those matters.
+
+**Two stronger models under matched conditions: 450 questions in batches of 30, near-identical instructions**
+
+| Model | English | Afghan Dari | Gap in points (95% interval) | p |
+|---|---|---|---|---|
+| Claude Opus 5.6 | 97.1% | 96.0% | 1.1 (0.0 to 2.3) | 0.12 |
+| Qwen 3.6 35B | 94.9% | 93.1% | 1.8 (−0.2 to 3.8) | 0.13 |
+
+- **We cannot tell these two gaps apart**: the difference is 0.7 points (−1.7 to 3.1).
+- **The set-up matters.** On the same 450 questions asked one at a time, Qwen's gap was 4.0 points (1.4 to 6.6).
+- Claude also answered 150 of these with Iranian Persian passages: 145 correct, the same as with Dari.
+- Claude ran as an agent that read the questions from files; Qwen was called directly.
+
+**Dari among 16 languages.** Qwen, a random 450 of the same questions, one at a time.
+
+| Passage | Correct (%) | Dari minus this language, points (95% interval) |
+|---|---|---|
+| English | 93.6 | −4.0 (−6.6 to −1.4) |
+| French | 92.7 | −3.1 (−5.6 to −0.7) |
+| Arabic | 92.0 | −2.4 (−4.9 to −0.2) |
+| Urdu | 91.1 | −1.6 (−4.3 to 1.1) |
+| Tajik | 91.1 | −1.6 (−4.3 to 1.1) |
+| Iranian Persian | 90.9 | −1.3 (−3.7 to 1.1) |
+| Uzbek | 90.9 | −1.3 (−4.2 to 1.4) |
+| Turkish | 90.7 | −1.1 (−3.6 to 1.5) |
+| Hindi | 90.0 | −0.4 (−3.3 to 2.2) |
+| Turkmen | 90.0 | −0.4 (−3.1 to 2.1) |
+| Swahili | 89.8 | −0.2 (−3.0 to 2.4) |
+| **Afghan Dari** | **89.6** |  |
+| Amharic | 88.9 | 0.7 (−2.0 to 3.3) |
+| Sorani Kurdish | 88.2 | 1.3 (−1.6 to 4.3) |
+| Southern Pashto | 85.8 | 3.8 (0.4 to 7.1) |
+| Hausa | 85.6 | 4.0 (0.9 to 7.2) |
+
+Most languages are too close to rank. Dari sat below English, French and Arabic, and above Pashto and Hausa. With 15 comparisons and no correction, the smaller differences could be chance. Tajik, written in Cyrillic, scored no worse than Dari.
+
+**Limits.** Belebele is public, so models may have seen the English version. The high no-passage score means many questions can be guessed or remembered, which hides part of any reading problem. This was exploratory: it was not planned in the [analysis plan](statistical_analysis_plan.md), and p values are not corrected for the number of comparisons.
+
+### 10.3 Writing Dari, measured
+`qwen3.6:35b-a3b` translated 100 FLORES-200 sentences each way. Scores are chrF, a measure of overlapping letter sequences from 0 to 100. Script: `scripts/translation_check.py`.
+
+| Asked for | Against the Dari translation | Against the Iranian Persian translation |
+|---|---|---|
+| Afghan Dari | 49.8 | 52.9 |
+| Iranian Persian | 48.6 | 53.7 |
+
+- **Text requested in Dari was closer to the Iranian Persian translation**, by 3.1 (95% interval 0.5 to 5.7). Asking for Dari moved the output towards Dari by only 2.0 (0.8 to 3.3).
+- This matches what AL-QASIDA found for Arabic dialects.
+- Translating out of Dari scored 64.0, and out of Iranian Persian 63.3. Scores into and out of a language are not directly comparable.
+- chrF is indirect evidence. The Iranian reference may simply use more common wording. The next test is more direct.
+
+**Which word does the model choose?** We took the 239 cases, across 214 FLORES-200 sentences and 45 words, where the professional Dari translation uses a word from DariKit's lexicon and the professional Iranian Persian translation uses its listed equivalent. Each model translated the same English sentences. Script: `scripts/word_choice.py`. Counts: `experiments/writing/`.
+
+| Model and request | Dari word | Iranian word | Both or neither |
+|---|---|---|---|
+| Qwen, asked for Afghan Dari | 4 (2%) | 221 (92%) | 14 (6%) |
+| Qwen, also told to use Afghanistan's vocabulary, not Iran's | 5 (2%) | 218 (91%) | 16 (7%) |
+| Qwen, asked for Iranian Persian | 2 (1%) | 218 (91%) | 19 (8%) |
+| Claude, asked for Afghan Dari | 227 (95%) | 1 (0%) | 11 (5%) |
+
+**A check that does not use our lexicon.** We learned 59 Dari and 29 Iranian marker words from the professional translations of *other* FLORES-200 sentences, after merging spelling and spacing variants and removing every lexicon word. Script: `scripts/marker_words.py`.
+
+| Text, same 214 sentences | Dari markers | Iranian markers | Dari share |
+|---|---|---|---|
+| Professional Dari | 91 | 10 | 90% |
+| Professional Iranian Persian | 9 | 44 | 17% |
+| Claude, asked for Afghan Dari | 46 | 1 | 98% |
+| Qwen, asked for Afghan Dari | 5 | 23 | 18% |
+| Qwen, with the clearer instruction | 7 | 22 | 24% |
+
+- **Asked for Dari, Qwen wrote Iranian Persian vocabulary; Claude wrote Dari vocabulary.** Both tests agree. Yet the two were close at *reading* Dari, so a reading score alone would have missed this.
+- **Telling Qwen to avoid Iranian vocabulary barely helped.** We tried one instruction and no word list.
+- **This measures vocabulary, not quality.** It does not show whether the Dari is accurate, natural or easy to understand. Many readers know both words. Claude's share is above the professionals', which could mean it overuses markers.
+- **The conditions were not identical.** Qwen translated one sentence at a time; Claude translated all 214 in one session. The sentences were also chosen because the professional translations differ, so these rates do not describe ordinary text.
+- No Dari speaker has checked the outputs or the lexicon.
+
+## 11. Position
 
 **Established findings we rely on:** script and tokenization disparities exist in other languages; Dari and Iranian Persian are lexically distinguishable in news text; LLM judges were unreliable in one Dari study.
 
@@ -156,10 +310,11 @@ Strong judges agreed with human preferences over 80% of the time on MT-Bench and
 
 **Recommended contacts** (for the project author to make): AAII, about complementary scope and shared review; Murtaza Nikzad, about review and the licence of Sawda. No contact has been made and neither is a collaborator.
 
-## 11. Not verified
+## 12. Not verified
 
 - Full text of Blasi et al., Ahia et al., Petrov et al., Cost-of-Pass, Shekar, Parsivar, DadmaTools, HELM, SEA-HELM, Global-MMLU, NLLB, the Hazm documentation and the HAI paper.
 - Dataset licences for LetHerLearn, PersianEmo, APARSIN and MuBench.
 - Availability and licence of the Malmasi–Dras corpus.
 - Mozilla Common Voice and UNDP pages: both sites blocked our requests, so they are not cited.
 - Ariana Nexus's claims, which come from its own marketing page.
+- *Towards Inclusive NLP* (OpenReview `WeHfpYOJMi`), which appears to cover Farsi and Dari. The site blocked our request, so we have not read it and do not rely on it.

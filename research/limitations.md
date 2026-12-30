@@ -3,7 +3,8 @@
 ## Current state
 - **No human has validated any Dari, Iranian Persian or Romanized Dari content.** There are no reviewers. All pilot items and lexicon entries are unreviewed drafts.
 - **The 20-task pilot tests the pipeline.** It cannot support claims about any language or model (see the power table in the [analysis plan](statistical_analysis_plan.md)).
-- No research result exists. Any smoke-test number describes software behaviour on unvalidated items.
+- No confirmatory result exists. Any smoke-test number describes software behaviour on unvalidated items.
+- **The tests in [section 10 of the literature review](literature_review.md) are exploratory.** They were not in the analysis plan, cover three models, and use public benchmark text that models may have seen. The word-choice test measures vocabulary, not quality. Claude Opus 5.6 was both a tested model and the tool used to run and score the tests; scoring uses fixed rules in `scripts/`, and an independent rerun is needed.
 
 ## Construct validity
 - **Translation effects.** An item drafted in one language and rendered in another may differ in difficulty or naturalness. `original_language` and `derivation` are recorded so this can be examined, not removed.

@@ -32,7 +32,7 @@ Two open-ended tasks per condition await human rating.
 
 ## About the stored files
 
-Folder paths in the manifests were changed from absolute to relative before publication. The answer key changed after run 1, so the tool refuses to rescore that run, although its stored scores and report remain readable. Run 2 used the current data file.
+Folder paths in the manifests were changed from absolute to relative before publication. The answer key changed after run 1, so the tool refuses to rescore that run, although its stored scores and report remain readable. Run 2 used the data file described below.
 
 ## Dataset version
 Both runs used the pilot file as of commit `b09cc39`. Its `source` and `provenance` labels were reworded later, which changes the file checksum. Prompts, answers and scoring rules are the same, but rescoring these runs needs the file from that commit.
